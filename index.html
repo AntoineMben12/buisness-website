@@ -1,0 +1,2134 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <!--
+    TODO — À CONFIRMER PAR LE PROPRIÉTAIRE AVANT MISE EN LIGNE
+    1. Adresse exacte (rue, quartier, points de repère) : section #visite, llms.txt, llms-full.txt et "streetAddress" du JSON-LD.
+    2. Coordonnées GPS : 3.8627429, 11.5253929 — à vérifier sur place (lien Google Maps et "geo" du JSON-LD).
+    3. Carte : remplacer les 9 lignes génériques « nom à confirmer » par les vrais plats et boissons.
+    4. Prix : remplacer chaque « à confirmer » par le prix réel. N'ajouter "priceRange" au JSON-LD que s'il est confirmé.
+    5. Horaires : tous les jours de 11 h à 02 h — à confirmer (hero, #visite, JSON-LD, llms.txt).
+    6. Nom de domaine : remplacer https://www.example.com/ dans canonical, og:url, JSON-LD, robots.txt, sitemap.xml, llms.txt et llms-full.txt.
+    7. Image de partage 1200 × 630 : remplacer https://www.example.com/og-image.jpg (og:image, twitter:image, "image" du JSON-LD) par une photo réelle autorisée.
+    8. Google Business Profile : ajouter "sameAs": ["..."] dans le JSON-LD avec l'URL vérifiée de la fiche, et aligner nom, adresse, téléphone et horaires (NAP).
+    Également à confirmer : le numéro +237 677 76 74 13 et la mention « Site réalisé par Next Lens ».
+  -->
+  <script>
+    (() => {
+      const root = document.documentElement;
+      root.classList.replace('no-js', 'js');
+      if (location.hash) root.classList.add('has-hash');
+      let theme = 'dark';
+      try {
+        const saved = localStorage.getItem('brasier-theme');
+        if (saved === 'light' || saved === 'dark') theme = saved;
+        else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) theme = 'light';
+      } catch {}
+      root.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Le Brasier de Mvog-Ada | Grillades au feu de bois &amp; musique live à Yaoundé</title>
+  <meta name="description" content="Grillades au feu de bois, cuisine camerounaise, musique live et karaoké à Mvog-Ada, Yaoundé. Préparez votre commande ou réservation sur WhatsApp ou par téléphone.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <meta name="theme-color" content="#16110E">
+  <meta name="color-scheme" content="dark light">
+  <meta name="geo.region" content="CM">
+  <meta name="geo.placename" content="Mvog-Ada, Yaoundé">
+
+  <!-- TODO domaine : remplacer https://www.example.com/ par l'URL finale (canonical, og:url, JSON-LD, robots.txt, sitemap.xml, llms.txt). -->
+  <link rel="canonical" href="https://www.example.com/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="text/markdown" href="llms.txt" title="Résumé pour agents IA (llms.txt)">
+  <link rel="alternate" type="text/markdown" href="llms-full.txt" title="Fiche complète pour agents IA (llms-full.txt)">
+
+  <!-- Open Graph / Twitter — TODO og:image : ajouter une photo réelle 1200 × 630 à cette URL. -->
+  <meta property="og:type" content="restaurant">
+  <meta property="og:locale" content="fr_CM">
+  <meta property="og:site_name" content="Le Brasier de Mvog-Ada">
+  <meta property="og:title" content="Le Brasier de Mvog-Ada | Grillades &amp; musique live à Yaoundé">
+  <meta property="og:description" content="Grillades au feu de bois, cuisine camerounaise, musique live et karaoké à Mvog-Ada, Yaoundé. Réservez ou commandez sur WhatsApp.">
+  <meta property="og:url" content="https://www.example.com/">
+  <meta property="og:image" content="https://www.example.com/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Le Brasier de Mvog-Ada, grillades au feu de bois et soirées live à Yaoundé (image à confirmer)">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Le Brasier de Mvog-Ada | Grillades &amp; musique live à Yaoundé">
+  <meta name="twitter:description" content="Grillades au feu de bois, cuisine camerounaise et musique live à Mvog-Ada, Yaoundé. Réservez votre table ou commandez sur WhatsApp.">
+  <meta name="twitter:image" content="https://www.example.com/og-image.jpg">
+  <meta name="twitter:image:alt" content="Le Brasier de Mvog-Ada, grillades au feu de bois et soirées live à Yaoundé (image à confirmer)">
+
+  <link rel="preload" href="fonts/fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/fraunces-500-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!--
+    Données structurées — TODO propriétaire : streetAddress est un placeholder et sameAs (Google Business Profile) doit être ajouté une fois vérifié.
+    « priceRange » est volontairement omis tant qu'il n'est pas confirmé. Aucun avis ni note n'est déclaré.
+  -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "@id": "https://www.example.com/#restaurant",
+    "name": "Le Brasier de Mvog-Ada",
+    "description": "Restaurant à Mvog-Ada, Yaoundé : grillades au feu de bois, cuisine camerounaise, musique live et karaoké. Commandes et réservations par WhatsApp ou téléphone.",
+    "url": "https://www.example.com/",
+    "telephone": "+237677767413",
+    "image": "https://www.example.com/og-image.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "À confirmer",
+      "addressLocality": "Yaoundé",
+      "addressRegion": "Centre",
+      "addressCountry": "CM"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 3.8627429,
+      "longitude": 11.5253929
+    },
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=3.8627429%2C11.5253929",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "11:00",
+        "closes": "02:00"
+      }
+    ],
+    "servesCuisine": ["Camerounaise", "Grillades au feu de bois"],
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Musique live", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Karaoké", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Grillades au feu de bois", "value": true }
+    ],
+    "hasMenu": {
+      "@type": "Menu",
+      "url": "https://www.example.com/#menu",
+      "hasMenuSection": [
+        {
+          "@type": "MenuSection",
+          "name": "Grillades",
+          "description": "Pièces cuites au feu de bois, à partager ou à garder pour soi (carte et prix à confirmer avec l’établissement)."
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Cuisine locale",
+          "description": "Cuisine camerounaise et accompagnements traditionnels (carte et prix à confirmer avec l’établissement)."
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Boissons",
+          "description": "Boissons fraîches, chaudes et de la maison (carte et prix à confirmer avec l’établissement)."
+        }
+      ]
+    },
+    "acceptsReservations": "https://wa.me/237677767413",
+    "potentialAction": [
+      {
+        "@type": "ReserveAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://wa.me/237677767413",
+          "actionPlatform": [
+            "http://schema.org/DesktopWebPlatform",
+            "http://schema.org/MobileWebPlatform"
+          ]
+        }
+      },
+      {
+        "@type": "OrderAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://wa.me/237677767413",
+          "actionPlatform": [
+            "http://schema.org/DesktopWebPlatform",
+            "http://schema.org/MobileWebPlatform"
+          ]
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* Polices auto-hébergées (sous-ensembles latins) */
+    @font-face {
+      font-family: "Fraunces";
+      src: url("fonts/fraunces-600.woff2") format("woff2");
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: "Fraunces";
+      src: url("fonts/fraunces-500-italic.woff2") format("woff2");
+      font-weight: 500;
+      font-style: italic;
+      font-display: swap;
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: "Instrument Sans";
+      src: url("fonts/instrument-sans-var.woff2") format("woff2");
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    /* Fallbacks à métriques ajustées : largeur moyenne calée sur Fraunces (Times) et Instrument Sans (Arial). */
+    @font-face {
+      font-family: "Fraunces Fallback";
+      src: local("Times New Roman"), local("Liberation Serif"), local("Georgia");
+      size-adjust: 91.6%;
+    }
+    @font-face {
+      font-family: "Instrument Fallback";
+      src: local("Arial"), local("Liberation Sans"), local("Helvetica Neue");
+      size-adjust: 101.1%;
+    }
+
+    :root {
+      /* Mode sombre par défaut : Braise nocturne */
+      --bg: #16110E;
+      --surface: #211813;
+      --header-bg: rgba(22, 17, 14, 0.92);
+      --header-bg-scrolled: rgba(33, 24, 19, 0.98);
+      --preview-bg: rgba(22, 17, 14, 0.72);
+      --ink: #F5EDE0;
+      --ink-muted: #CDBFB0;
+      --clay: #8A6753;
+      --accent: #FF6B2A;
+      --accent-ink: #16110E;
+      --accent-tint: rgba(255, 107, 42, 0.14);
+      --accent-hover-tint: rgba(255, 107, 42, 0.08);
+      --accent-ring: rgba(255, 107, 42, 0.42);
+      --hero-glow: rgba(255, 107, 42, 0.1);
+      --line: rgba(138, 103, 83, 0.36);
+      --line-soft: rgba(138, 103, 83, 0.22);
+      --border-control: rgba(138, 103, 83, 0.5);
+      --border-ghost: rgba(245, 237, 224, 0.42);
+      --placeholder: rgba(205, 191, 176, 0.62);
+      --shadow-float: 0 12px 28px rgba(8, 5, 4, 0.48);
+      --shadow-drawer: 0 20px 42px rgba(8, 5, 4, 0.62);
+      --shadow-hearth: none;
+      --scroll-thumb: rgba(138, 103, 83, 0.56);
+
+      /* Typographie */
+      --font-display: "Fraunces", "Fraunces Fallback", Georgia, "Times New Roman", serif;
+      --font-body: "Instrument Sans", "Instrument Fallback", "Helvetica Neue", Arial, sans-serif;
+      --step--1: 0.8125rem;
+      --step-0: clamp(1rem, 0.96rem + 0.18vw, 1.0625rem);
+      --step-1: clamp(1.06rem, 1rem + 0.35vw, 1.22rem);
+      --step-2: clamp(1.5rem, 1.25rem + 0.9vw, 2rem);
+      --step-h2: clamp(2.25rem, 1.7rem + 2.5vw, 3.85rem);
+      --step-hero: clamp(3.15rem, 6.2vw + 1.65rem, 7.25rem);
+      --step-hero-place: clamp(1.65rem, 2.2vw + 1.05rem, 3.15rem);
+
+      /* Espacement */
+      --section-pad: clamp(4.25rem, 7.5vw, 6.75rem);
+
+      /* Grille et formes */
+      --container: 1080px;
+      --gutter: clamp(1rem, 4vw, 2.5rem);
+      --header-gap: 0.5rem;
+      --radius: 6px;
+      --ease-out: cubic-bezier(0.22, 0.68, 0.16, 1);
+      --ease-icon: cubic-bezier(0.2, 0, 0, 1);
+    }
+
+    /* Mode clair : Pierre & Cendre (contraste vérifié >= 5.1:1) */
+    :root[data-theme="light"] {
+      color-scheme: light;
+      --bg: #EDE8E0;
+      --surface: #E2DBD0;
+      --header-bg: rgba(237, 232, 224, 0.92);
+      --header-bg-scrolled: rgba(226, 219, 208, 0.97);
+      --preview-bg: rgba(250, 246, 240, 0.85);
+      --ink: #191310;
+      --ink-muted: #54463D;
+      --clay: #7A6355;
+      --accent: #B83A08;
+      --accent-ink: #FAF5EE;
+      --accent-tint: rgba(184, 58, 8, 0.11);
+      --accent-hover-tint: rgba(184, 58, 8, 0.07);
+      --accent-ring: rgba(184, 58, 8, 0.42);
+      --hero-glow: rgba(184, 58, 8, 0.08);
+      --line: rgba(122, 99, 85, 0.34);
+      --line-soft: rgba(122, 99, 85, 0.21);
+      --border-control: rgba(122, 99, 85, 0.46);
+      --border-ghost: rgba(25, 19, 16, 0.34);
+      --placeholder: rgba(84, 70, 61, 0.65);
+      --shadow-float: 0 10px 26px rgba(25, 19, 16, 0.1);
+      --shadow-drawer: 0 18px 38px rgba(25, 19, 16, 0.16);
+      --shadow-hearth: 0 18px 40px rgba(25, 19, 16, 0.18);
+      --scroll-thumb: rgba(122, 99, 85, 0.55);
+    }
+
+    /* Base & surfaces navigateur */
+    *, *::before, *::after { box-sizing: border-box; }
+    * { margin: 0; }
+    html {
+      background: var(--bg);
+      color-scheme: dark;
+      accent-color: var(--accent);
+      scrollbar-color: var(--scroll-thumb) var(--bg);
+      scrollbar-width: thin;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+      scroll-padding-top: 4.75rem;
+      overflow-x: clip;
+    }
+    html[data-theme="light"] { color-scheme: light; }
+    @media (prefers-reduced-motion: no-preference) {
+      html { scroll-behavior: smooth; }
+    }
+    body {
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: var(--step-0);
+      line-height: 1.65;
+      font-synthesis-weight: none;
+      -webkit-font-smoothing: antialiased;
+      caret-color: var(--accent);
+      overflow-x: clip;
+      transition: background-color 0.22s ease, color 0.22s ease;
+    }
+    svg { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; cursor: pointer; }
+    button, input, select { font: inherit; color: inherit; }
+    button { background: none; border: 0; cursor: pointer; }
+    ul, ol { list-style: none; padding: 0; }
+    address { font-style: normal; }
+    h1, h2, h3 {
+      font-family: var(--font-display);
+      font-weight: 600;
+      line-height: 1.04;
+      letter-spacing: -0.02em;
+      text-wrap: balance;
+    }
+    p { text-wrap: pretty; }
+    :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+    #contenu:focus { outline: none; }
+    ::selection { background: var(--accent); color: var(--accent-ink); }
+
+    ::-webkit-scrollbar { width: 10px; height: 10px; }
+    ::-webkit-scrollbar-track { background: var(--bg); }
+    ::-webkit-scrollbar-thumb {
+      background: var(--scroll-thumb);
+      border: 2px solid var(--bg);
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover { background: var(--clay); }
+
+    /* View Transitions API : transition circulaire depuis le bouton de thème */
+    ::view-transition-old(root),
+    ::view-transition-new(root) {
+      animation: none;
+      mix-blend-mode: normal;
+    }
+    ::view-transition-new(root) { z-index: 2; }
+    ::view-transition-old(root) { z-index: 1; }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    .sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+    .icon { width: 1.15rem; height: 1.15rem; flex: none; }
+    .container {
+      width: 100%;
+      max-width: calc(var(--container) + 2 * var(--gutter));
+      min-width: 0;
+      margin-inline: auto;
+      padding-inline: var(--gutter);
+    }
+
+    /* Lien d'évitement */
+    .skip-link {
+      position: fixed;
+      top: 0.75rem;
+      left: 0.75rem;
+      z-index: 200;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0.55rem 1rem;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-size: 0.92rem;
+      font-weight: 600;
+      border-radius: var(--radius);
+      transform: translateY(-160%);
+      transition: transform 0.18s var(--ease-out);
+    }
+    .skip-link:focus-visible { transform: translateY(0); outline-color: var(--ink); }
+
+    /* Boutons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      min-height: 52px;
+      padding: 0.8rem 1.35rem;
+      border: 1px solid transparent;
+      border-radius: var(--radius);
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      font-weight: 600;
+      line-height: 1.2;
+      letter-spacing: 0.005em;
+      text-align: center;
+      cursor: pointer;
+      transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.14s var(--ease-out);
+    }
+    .btn .icon { width: 1.1rem; height: 1.1rem; }
+    .btn:active { transform: scale(0.97); }
+    .btn--ember { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+    .btn--ember:hover { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+    .btn--ghost { background: transparent; border-color: var(--border-ghost); color: var(--ink); }
+    .btn--ghost:hover { background: var(--accent-hover-tint); border-color: var(--accent); color: var(--accent); }
+
+    /* En-tête flottant */
+    .top-sentinel { position: absolute; top: 0; left: 0; width: 1px; height: 28px; pointer-events: none; }
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      padding: var(--header-gap) var(--gutter) 0;
+    }
+    .site-header__inner {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      column-gap: 0.45rem;
+      width: 100%;
+      max-width: var(--container);
+      min-height: 56px;
+      margin-inline: auto;
+      padding: 0.38rem 0.42rem 0.38rem 0.85rem;
+      background: var(--header-bg);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      transition: background-color 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+    .site-header.is-scrolled .site-header__inner {
+      background: var(--header-bg-scrolled);
+      border-color: var(--border-control);
+      box-shadow: var(--shadow-float);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      justify-self: start;
+      min-width: 0;
+      min-height: 44px;
+      color: var(--ink);
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      line-height: 1;
+      white-space: nowrap;
+      transition: color 0.18s ease;
+    }
+    .brand__mark { width: 1.15rem; height: 1.15rem; flex: none; color: var(--accent); }
+    .brand:hover { color: var(--accent); }
+    .site-header__actions { display: flex; align-items: center; justify-self: end; gap: 0.3rem; flex: none; }
+    .btn--header { min-height: 44px; padding: 0.42rem 0.65rem; gap: 0.35rem; font-size: 0.82rem; border-radius: 8px; white-space: nowrap; }
+    .btn--header .icon { width: 0.96rem; height: 0.96rem; }
+    @media (max-width: 389px) {
+      .btn--header { width: 44px; padding: 0; }
+      .btn--header__label {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+      }
+    }
+
+    /* Bouton de bascule clair / sombre */
+    .theme-toggle {
+      position: relative;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--border-control);
+      border-radius: 8px;
+      color: var(--ink);
+      transition: color 0.18s ease, border-color 0.18s ease, background-color 0.18s ease, transform 0.14s var(--ease-out);
+    }
+    .js .theme-toggle { display: inline-flex; }
+    .theme-toggle:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-hover-tint); }
+    .theme-toggle:active { transform: scale(0.96); }
+    .theme-toggle__icon {
+      position: absolute;
+      width: 1.12rem;
+      height: 1.12rem;
+      transition: opacity 0.24s var(--ease-icon), transform 0.24s var(--ease-icon);
+    }
+    /* Sombre actif -> icône Soleil visible (proposer le passage au clair) */
+    .theme-toggle__sun { opacity: 1; transform: scale(1) rotate(0deg); }
+    .theme-toggle__moon { opacity: 0; transform: scale(0.45) rotate(-25deg); }
+    html[data-theme="light"] .theme-toggle__sun { opacity: 0; transform: scale(0.45) rotate(25deg); }
+    html[data-theme="light"] .theme-toggle__moon { opacity: 1; transform: scale(1) rotate(0deg); }
+
+    .site-nav {
+      position: absolute;
+      top: calc(100% + 0.5rem);
+      left: 0;
+      right: 0;
+      padding: 0.45rem;
+      background: var(--surface);
+      border: 1px solid var(--border-control);
+      border-radius: 12px;
+      box-shadow: var(--shadow-drawer);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translate3d(0, -0.35rem, 0);
+      transition: opacity 0.18s ease, transform 0.2s var(--ease-out), visibility 0s linear 0.18s;
+    }
+    .site-nav.is-open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translate3d(0, 0, 0);
+      transition: opacity 0.18s ease, transform 0.2s var(--ease-out), visibility 0s;
+    }
+    .site-nav__list { display: flex; flex-direction: column; gap: 0.1rem; }
+    .site-nav__link {
+      display: flex;
+      align-items: center;
+      min-height: 48px;
+      padding: 0 0.85rem;
+      border-radius: 8px;
+      color: var(--ink);
+      font-size: 1rem;
+      font-weight: 500;
+      transition: color 0.18s ease, background-color 0.18s ease;
+    }
+    .site-nav__link:hover { background: var(--accent-hover-tint); color: var(--accent); }
+    .site-nav__link[aria-current="location"] { color: var(--accent); }
+
+    .nav-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--border-control);
+      border-radius: 8px;
+      color: var(--ink);
+      transition: color 0.18s ease, border-color 0.18s ease;
+    }
+    .js .nav-toggle { display: inline-flex; }
+    .nav-toggle:hover { color: var(--accent); border-color: var(--accent); }
+    .nav-toggle .icon { width: 1.25rem; height: 1.25rem; }
+    .nav-toggle__close { display: none; }
+    .nav-toggle[aria-expanded="true"] .nav-toggle__open { display: none; }
+    .nav-toggle[aria-expanded="true"] .nav-toggle__close { display: block; }
+
+    /* Sans JavaScript, les ancres restent visibles et utilisables sur mobile. */
+    .no-js .site-nav {
+      position: static;
+      grid-column: 1 / -1;
+      margin-top: 0.35rem;
+      padding: 0.3rem 0 0;
+      background: transparent;
+      border: 0;
+      border-top: 1px solid var(--line-soft);
+      border-radius: 0;
+      box-shadow: none;
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: none;
+    }
+    .no-js .site-nav__list { flex-direction: row; flex-wrap: wrap; gap: 0 0.9rem; }
+    .no-js .site-nav__link { padding: 0; }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      isolation: isolate;
+      display: flex;
+      align-items: center;
+      min-height: min(calc(100svh - 4.125rem), 52rem);
+      padding-block: clamp(2.1rem, 5vh, 3.25rem) clamp(2.75rem, 6vh, 4rem);
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: radial-gradient(54% 52% at 82% 46%, var(--hero-glow), transparent 70%);
+      pointer-events: none;
+    }
+    .hero__grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      align-items: center;
+      gap: clamp(2rem, 5vw, 3rem);
+    }
+    .hero__content { min-width: 0; }
+    .hero__title { margin: 0; }
+    .hero__name {
+      display: block;
+      color: var(--ink);
+      font-family: var(--font-display);
+      font-size: var(--step-hero);
+      font-weight: 600;
+      line-height: 0.88;
+      letter-spacing: -0.032em;
+    }
+    .hero__place {
+      display: block;
+      margin-top: 0.12em;
+      color: var(--accent);
+      font-family: var(--font-display);
+      font-size: var(--step-hero-place);
+      font-style: italic;
+      font-weight: 500;
+      line-height: 1.04;
+      letter-spacing: -0.015em;
+    }
+    .hero__claim {
+      margin-top: clamp(1rem, 2.2vh, 1.45rem);
+      max-width: 34ch;
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: clamp(1.12rem, 0.65vw + 1rem, 1.42rem);
+      font-weight: 500;
+      line-height: 1.38;
+    }
+    .hero__lead {
+      max-width: 48ch;
+      margin-top: 0.8rem;
+      color: var(--ink-muted);
+      font-size: var(--step-1);
+      line-height: 1.62;
+    }
+    .hero__actions {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.7rem;
+      max-width: 25rem;
+      margin-top: clamp(1.35rem, 2.8vh, 1.9rem);
+    }
+    .hero__hours {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem 0.65rem;
+      margin-top: 1.1rem;
+      color: var(--ink-muted);
+      font-size: 0.875rem;
+      line-height: 1.45;
+      font-variant-numeric: tabular-nums;
+    }
+    .hero__hours .icon { width: 0.96rem; height: 0.96rem; color: var(--accent); }
+    .hero__status { color: var(--ink); font-weight: 600; }
+    .hero__status:empty { display: none; }
+
+    .hero__visual { display: flex; justify-content: center; min-width: 0; }
+    .hearth { width: min(68vw, 17.5rem); max-width: 100%; }
+    /* Le foyer reste sombre dans les deux thèmes : brasero en fonte posé sur la pierre claire ou le charbon. */
+    .hearth__frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1;
+      overflow: hidden;
+      border-radius: 50%;
+      background: #1D1511;
+      box-shadow: var(--shadow-hearth);
+    }
+    .hearth__art { width: 100%; height: 100%; }
+    .hearth__caption {
+      margin-top: 0.75rem;
+      color: var(--ink-muted);
+      font-family: var(--font-display);
+      font-size: clamp(0.98rem, 0.5vw + 0.88rem, 1.18rem);
+      font-style: italic;
+      font-weight: 500;
+      line-height: 1.25;
+      text-align: center;
+    }
+    .hearth__sparks { position: absolute; inset: 0; pointer-events: none; }
+    .hearth__spark {
+      position: absolute;
+      left: var(--x);
+      top: var(--y);
+      width: var(--size, 4px);
+      height: var(--size, 4px);
+      border-radius: 50%;
+      background: #FF6B2A;
+      opacity: 0;
+      animation: spark-rise var(--dur, 10s) linear infinite;
+      animation-delay: var(--delay, 0s);
+      will-change: transform, opacity;
+    }
+    .hearth__spark--pale { background: #F5EDE0; }
+
+    /* Sections */
+    .section {
+      position: relative;
+      padding-block: var(--section-pad);
+      transition: background-color 0.22s ease;
+    }
+    .section--menu, .section--visite { background: var(--bg); }
+    .section--soirees { background: var(--surface); }
+    .section__head {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.9rem;
+      align-items: end;
+      margin-bottom: clamp(2.1rem, 4.2vw, 3.25rem);
+      padding-top: clamp(1.25rem, 2.4vw, 1.85rem);
+      border-top: 1px solid var(--line);
+    }
+    .section__title { color: var(--ink); font-size: var(--step-h2); line-height: 0.98; letter-spacing: -0.028em; }
+    .section__lead { max-width: 50ch; color: var(--ink-muted); font-size: var(--step-1); line-height: 1.62; }
+
+    /* Carte — transitions et animations éditoriales (toujours lisible à opacity: 1) */
+    .menu__filter {
+      display: none;
+      flex-wrap: wrap;
+      gap: 0.38rem;
+      margin-bottom: 1.5rem;
+    }
+    .js .menu__filter { display: flex; }
+    .menu__filter-btn {
+      min-height: 44px;
+      padding: 0.4rem 0.72rem;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      color: var(--ink-muted);
+      font-size: 0.82rem;
+      font-weight: 600;
+      transition: border-color 0.18s ease, color 0.18s ease, background-color 0.18s ease, transform 0.14s var(--ease-out);
+    }
+    .menu__filter-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .menu__filter-btn:active { transform: scale(0.97); }
+    .menu__filter-btn[aria-pressed="true"] {
+      background: var(--accent-tint);
+      border-color: var(--accent);
+      color: var(--ink);
+    }
+
+    .menu__groups { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.1rem; }
+    .menu__group {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--line-soft);
+      transition: transform 0.52s var(--ease-out);
+    }
+    .menu__group[hidden] { display: none; }
+    /* Filet supérieur animé façon trait d'impression à l'entrée de la section */
+    .menu__group::before {
+      content: "";
+      position: absolute;
+      top: -1px;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: var(--line);
+      transform-origin: left center;
+      transform: scaleX(1);
+      transition: transform 0.6s var(--ease-out);
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .js .section--menu:not(.is-entered) .menu__group { transform: translate3d(0, 12px, 0); }
+      .js .section--menu:not(.is-entered) .menu__group::before { transform: scaleX(0.18); }
+      .js .section--menu.is-entered .menu__group {
+        transform: translate3d(0, 0, 0);
+        transition-delay: calc(var(--col, 0) * 70ms);
+      }
+      .js .section--menu.is-entered .menu__group::before {
+        transform: scaleX(1);
+        transition-delay: calc(var(--col, 0) * 70ms);
+      }
+    }
+
+    .menu__group-head { display: flex; align-items: center; gap: 0.65rem; margin-bottom: 0.55rem; }
+    .menu__icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2.15rem;
+      height: 2.15rem;
+      flex: none;
+      border: 1px solid var(--accent-ring);
+      border-radius: 50%;
+      color: var(--accent);
+      transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.22s var(--ease-out);
+    }
+    .menu__group:hover .menu__icon,
+    .menu__group:focus-within .menu__icon {
+      border-color: var(--accent);
+      background: var(--accent-hover-tint);
+    }
+    .menu__icon .icon { width: 1.05rem; height: 1.05rem; }
+    .menu__group-title { color: var(--ink); font-size: var(--step-2); font-style: italic; font-weight: 500; line-height: 1.1; letter-spacing: -0.012em; }
+    .menu__desc { max-width: 38ch; margin-bottom: 1rem; color: var(--ink-muted); font-size: 0.94rem; line-height: 1.6; }
+    .menu__list { display: flex; flex-direction: column; }
+    .menu__item {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.82rem 0;
+      border-top: 1px solid var(--line-soft);
+      transition: border-top-color 0.18s ease;
+    }
+    .menu__item:first-child { border-top: 0; padding-top: 0.3rem; }
+    .menu__item:hover { border-top-color: var(--clay); }
+    .menu__info { display: flex; flex-direction: column; gap: 0.12rem; min-width: 0; }
+    .menu__name {
+      color: var(--ink);
+      font-size: 1rem;
+      font-weight: 500;
+      line-height: 1.35;
+      transition: transform 0.18s var(--ease-out), color 0.18s ease;
+    }
+    .menu__item:hover .menu__name { transform: translate3d(4px, 0, 0); }
+    .menu__pending { color: var(--ink-muted); font-size: 0.8125rem; font-style: italic; line-height: 1.35; }
+    .menu__price {
+      flex: none;
+      color: var(--ink-muted);
+      font-size: 0.85rem;
+      font-weight: 500;
+      line-height: 1.35;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+      transition: color 0.18s ease;
+    }
+    .menu__item:hover .menu__price { color: var(--ink); }
+    .menu__ask {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      align-self: flex-start;
+      min-height: 44px;
+      margin-top: auto;
+      padding-top: 0.85rem;
+      color: var(--ink);
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: underline;
+      text-decoration-color: var(--accent);
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 0.25em;
+      transition: color 0.18s ease;
+    }
+    .menu__ask:hover { color: var(--accent); }
+
+    /* Panneau de commande & réservation WhatsApp */
+    .order-note {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.65rem;
+      align-items: start;
+      margin-top: clamp(2.35rem, 4.5vw, 3.5rem);
+      padding: clamp(1.35rem, 2.8vw, 2.15rem);
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--accent);
+      border-radius: 0 0 var(--radius) var(--radius);
+      scroll-margin-top: 5.5rem;
+      transition: background-color 0.22s ease, border-color 0.22s ease;
+    }
+    .order-note__title { margin-bottom: 0.45rem; color: var(--ink); font-size: clamp(1.4rem, 1vw + 1.15rem, 1.9rem); font-style: italic; font-weight: 500; line-height: 1.15; }
+    .order-note__text { max-width: 56ch; color: var(--ink-muted); font-size: 0.96rem; line-height: 1.62; }
+    .order-note__preview {
+      margin-top: 1.1rem;
+      padding: 0.85rem 1rem;
+      background: var(--preview-bg);
+      border: 1px solid var(--line-soft);
+      border-radius: var(--radius);
+      color: var(--ink);
+      font-size: 0.88rem;
+      line-height: 1.5;
+      transition: border-color 0.25s ease, background-color 0.25s ease;
+    }
+    .order-note__preview.is-pulsing {
+      animation: preview-pulse 1s var(--ease-out);
+    }
+    .order-note__preview-text.is-nudged {
+      animation: preview-nudge 0.18s var(--ease-out);
+    }
+    .order-note__preview-label {
+      display: block;
+      margin-bottom: 0.25rem;
+      color: var(--ink-muted);
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+
+    @keyframes preview-pulse {
+      0% { border-color: var(--accent); background: var(--accent-tint); }
+      100% { border-color: var(--line-soft); background: var(--preview-bg); }
+    }
+    @keyframes preview-nudge {
+      from { opacity: 0.65; transform: translate3d(0, 4px, 0); }
+      to { opacity: 1; transform: translate3d(0, 0, 0); }
+    }
+
+    /* Compositeur WhatsApp */
+    .composer { display: grid; gap: 1rem; min-width: 0; }
+    .composer__fieldset { border: 0; padding: 0; min-width: 0; }
+    .composer__legend { margin-bottom: 0.45rem; color: var(--ink-muted); font-size: 0.84rem; font-weight: 600; }
+    .composer__radios { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+    .composer__chip {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0.45rem 0.85rem;
+      border: 1px solid var(--border-control);
+      border-radius: var(--radius);
+      color: var(--ink);
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: border-color 0.18s ease, background-color 0.18s ease, color 0.18s ease;
+    }
+    .composer__chip input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+    .composer__chip:hover { border-color: var(--accent); color: var(--accent); }
+    .composer__chip:has(input:checked) {
+      background: var(--accent-tint);
+      border-color: var(--accent);
+      color: var(--ink);
+      font-weight: 600;
+    }
+    .composer__chip:has(input:focus-visible) { outline: 2px solid var(--ink); outline-offset: 2px; }
+    .composer__row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.85rem; }
+    .composer__field { display: flex; flex-direction: column; gap: 0.35rem; min-width: 0; }
+    .composer__label { color: var(--ink-muted); font-size: 0.84rem; font-weight: 600; }
+    .composer__input {
+      width: 100%;
+      min-height: 44px;
+      padding: 0.55rem 0.78rem;
+      background: var(--bg);
+      border: 1px solid var(--border-control);
+      border-radius: var(--radius);
+      color: var(--ink);
+      font-size: 0.94rem;
+      line-height: 1.4;
+      transition: border-color 0.18s ease, background-color 0.22s ease;
+    }
+    .composer__input::placeholder { color: var(--placeholder); }
+    .composer__input:hover { border-color: var(--clay); }
+    .composer__input:focus { outline: none; border-color: var(--accent); }
+    .composer__input:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+    .composer__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.65rem; margin-top: 0.2rem; }
+    .composer__feedback { min-height: 1.3em; color: var(--accent); font-size: 0.85rem; font-weight: 500; }
+
+    /* Soirées */
+    .soirees__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.2rem; }
+    .soiree { padding-top: 1.25rem; border-top: 1px solid var(--line); }
+    .soiree__head { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.85rem; }
+    .soiree__icon { width: 1.65rem; height: 1.65rem; color: var(--accent); }
+    .soiree__title { color: var(--ink); font-size: clamp(1.85rem, 1.35vw + 1.4rem, 2.65rem); font-style: italic; font-weight: 500; line-height: 1; letter-spacing: -0.018em; }
+    .soiree__text { max-width: 46ch; color: var(--ink-muted); line-height: 1.68; }
+    .soiree__meta { display: inline-flex; align-items: center; gap: 0.45rem; margin-top: 1.05rem; color: var(--ink); font-size: 0.84rem; line-height: 1.4; }
+    .soiree__meta .icon { width: 0.95rem; height: 0.95rem; color: var(--accent); }
+    .soirees__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: clamp(2rem, 4vw, 2.75rem); }
+
+    /* Nous trouver */
+    .visite__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem; align-items: start; }
+    .visite__place { color: var(--ink); font-family: var(--font-display); font-size: clamp(2rem, 1.7vw + 1.35rem, 3rem); font-weight: 600; line-height: 1.06; letter-spacing: -0.022em; }
+    .visite__place span { display: block; }
+    .visite__pending { margin-top: 0.55rem; color: var(--ink-muted); font-size: 0.88rem; font-style: italic; line-height: 1.5; }
+    .contact-list { margin-top: 1.75rem; border-top: 1px solid var(--line-soft); }
+    .contact-list li { display: flex; align-items: center; gap: 0.5rem; border-bottom: 1px solid var(--line-soft); }
+    .contact-link {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      flex: 1;
+      min-width: 0;
+      min-height: 54px;
+      padding: 0.5rem 0.1rem;
+      color: var(--ink);
+      font-size: 1rem;
+      font-weight: 500;
+      line-height: 1.35;
+      font-variant-numeric: tabular-nums;
+      transition: color 0.18s ease;
+    }
+    .contact-link .icon { width: 1.12rem; height: 1.12rem; color: var(--accent); transition: color 0.18s ease; }
+    .contact-link .icon--ext { width: 0.95rem; height: 0.95rem; margin-left: auto; color: var(--ink-muted); }
+    .contact-link:hover { color: var(--accent); }
+    .contact-link:hover .icon--ext { color: var(--accent); }
+    .contact-copy {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.38rem;
+      min-height: 44px;
+      padding: 0.35rem 0.75rem;
+      border: 1px solid var(--border-control);
+      border-radius: var(--radius);
+      color: var(--ink-muted);
+      font-size: 0.82rem;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: color 0.18s ease, border-color 0.18s ease, transform 0.14s var(--ease-out);
+    }
+    .contact-copy .icon { width: 0.92rem; height: 0.92rem; }
+    .contact-copy:hover { border-color: var(--accent); color: var(--accent); }
+    .contact-copy:active { transform: scale(0.97); }
+    .contact-copy.is-copied { border-color: var(--accent); color: var(--accent); }
+    .visite__foot { margin-top: 1.1rem; max-width: 46ch; color: var(--ink-muted); font-size: 0.9rem; line-height: 1.55; }
+
+    .hours {
+      padding: clamp(1.35rem, 2.8vw, 2rem);
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--accent);
+      border-radius: 0 0 var(--radius) var(--radius);
+      transition: background-color 0.22s ease, border-color 0.22s ease;
+    }
+    .hours__head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.4rem 1rem;
+      margin-bottom: 1.05rem;
+    }
+    .hours__title { color: var(--ink); font-size: clamp(1.4rem, 0.9vw + 1.15rem, 1.85rem); font-style: italic; font-weight: 500; line-height: 1.15; }
+    .hours__live { color: var(--accent); font-size: 0.82rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+    .hours__live:empty { display: none; }
+    .hours__list { display: flex; flex-direction: column; }
+    .hours__row { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding: 0.62rem 0; border-top: 1px solid var(--line-soft); }
+    .hours__row:first-child { padding-top: 0; border-top: 0; }
+    .hours__row:last-child { padding-bottom: 0; }
+    .hours__day { color: var(--ink-muted); font-size: 0.95rem; }
+    .hours__row.is-today .hours__day { color: var(--accent); font-weight: 600; }
+    .hours__time { color: var(--ink); font-size: 0.95rem; font-weight: 500; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .hours__note { margin-top: 1.05rem; padding-top: 0.9rem; border-top: 1px dashed var(--line); color: var(--ink-muted); font-size: 0.82rem; font-style: italic; line-height: 1.5; }
+
+    /* Pied de page */
+    .site-footer {
+      padding-block: clamp(2.75rem, 5vw, 3.75rem) 2rem;
+      background: var(--bg);
+      border-top: 1px solid var(--line);
+      transition: background-color 0.22s ease;
+    }
+    .site-footer__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
+    .site-footer__name { color: var(--ink); font-family: var(--font-display); font-size: 1.65rem; font-weight: 600; line-height: 1; letter-spacing: -0.025em; }
+    .site-footer__name em { color: var(--ink-muted); font-weight: 500; }
+    .site-footer__tagline { max-width: 43ch; margin-top: 0.55rem; color: var(--ink-muted); font-size: 0.9rem; line-height: 1.55; }
+    .nowrap { white-space: nowrap; }
+    .site-footer__nav ul { display: flex; flex-wrap: wrap; gap: 0.15rem 1.3rem; }
+    .site-footer__nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-size: 0.92rem; font-weight: 500; transition: color 0.18s ease; }
+    .site-footer__nav a:hover { color: var(--accent); }
+    .site-footer__legal { color: var(--ink-muted); font-size: 0.82rem; line-height: 1.7; }
+    .site-footer__legal p + p { margin-top: 0.15rem; }
+    .site-footer__credit { color: var(--ink); }
+
+    /* Mouvement subtil à partir d'un état déjà lisible (jamais opacity: 0) */
+    @keyframes settle {
+      from { transform: translate3d(0, 10px, 0); }
+      to { transform: translate3d(0, 0, 0); }
+    }
+    @keyframes spark-rise {
+      0% { opacity: 0; transform: translate3d(0, 0, 0) scale(0.6); }
+      12% { opacity: 0.92; }
+      55% { opacity: 0.65; }
+      100% { opacity: 0; transform: translate3d(var(--drift, 14px), calc(-1 * var(--rise, 170px)), 0) scale(0.25); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .js [data-enter] {
+        animation: settle 0.5s var(--ease-out) both;
+        animation-delay: var(--enter-delay, 0ms);
+      }
+    }
+
+    /* 640 px — premiers conforts tablette */
+    @media (min-width: 640px) {
+      .brand { font-size: 1.25rem; }
+      .btn--header { padding: 0.45rem 0.72rem; font-size: 0.84rem; }
+      .site-header__actions { gap: 0.35rem; }
+      .hero__actions { grid-template-columns: max-content max-content; max-width: none; }
+      .composer__row { grid-template-columns: minmax(0, 0.55fr) minmax(0, 1fr); }
+      .soirees__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    /* 768 px — navigation complète, grilles à deux colonnes */
+    @media (min-width: 768px) {
+      :root { --header-gap: 0.75rem; }
+      html { scroll-padding-top: 5rem; }
+      .site-header__inner {
+        grid-template-columns: auto minmax(0, 1fr) auto;
+        column-gap: 1rem;
+        min-height: 64px;
+        padding: 0.4rem 0.55rem 0.4rem 1.15rem;
+      }
+      .site-nav {
+        position: static;
+        grid-column: auto;
+        justify-self: center;
+        margin: 0;
+        padding: 0;
+        background: transparent;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+        transform: none;
+        transition: none;
+      }
+      .site-nav__list { flex-direction: row; gap: clamp(1rem, 2.2vw, 2rem); }
+      .site-nav__link { min-height: 44px; padding: 0.35rem 0.1rem; font-size: 0.93rem; }
+      .site-nav__link:hover { background: transparent; }
+      .site-nav__link[aria-current="location"] {
+        text-decoration: underline;
+        text-decoration-color: var(--accent);
+        text-decoration-thickness: 2px;
+        text-underline-offset: 0.3em;
+      }
+      .no-js .site-nav { margin-top: 0; padding: 0; border-top: 0; }
+      .no-js .site-nav__list { flex-wrap: nowrap; gap: clamp(1rem, 2.2vw, 2rem); }
+      .nav-toggle, .js .nav-toggle { display: none; }
+      .brand { font-size: 1.35rem; }
+
+      .hero { min-height: min(calc(100svh - 4.75rem), 52rem); }
+      .hero__grid { gap: 2.25rem; }
+      .hearth { width: min(46vw, 20rem); }
+
+      .section__head { grid-template-columns: minmax(0, 1fr) minmax(0, 0.98fr); column-gap: clamp(2rem, 5vw, 4rem); }
+      .order-note { grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: clamp(1.5rem, 3.5vw, 3rem); }
+
+      .soirees__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; }
+      .soiree { padding: 1.35rem clamp(1.4rem, 3.2vw, 2.6rem) 0; border-left: 1px solid var(--line-soft); }
+      .soiree:first-child { padding-left: 0; border-left: 0; }
+      .soiree:last-child { padding-right: 0; }
+
+      .visite__grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); column-gap: clamp(2rem, 5vw, 4.5rem); }
+
+      .site-footer__grid { grid-template-columns: minmax(0, 1fr) auto; align-items: end; row-gap: 1.75rem; column-gap: 2rem; }
+      .site-footer__nav { justify-self: end; }
+      .site-footer__nav ul { flex-wrap: nowrap; gap: 0.15rem 1.25rem; }
+      .site-footer__legal {
+        grid-column: 1 / -1;
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 1rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid var(--line-soft);
+      }
+      .site-footer__legal p + p { margin-top: 0; }
+    }
+
+    /* 1024 px — hero et carte sur deux / trois colonnes */
+    @media (min-width: 1024px) {
+      .site-header__inner { column-gap: 1.25rem; }
+      .hero { padding-block: clamp(1.5rem, 4vh, 2.75rem); }
+      .hero__grid { grid-template-columns: minmax(0, 1.48fr) minmax(0, 1fr); column-gap: clamp(1.5rem, 2.8vw, 2.5rem); }
+      .hero__visual { justify-content: flex-end; align-self: center; }
+      .hearth { width: 100%; max-width: 24.5rem; }
+
+      .js .menu__filter { display: none; }
+      .menu__groups { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; }
+      .menu__group[hidden] { display: flex; }
+      .menu__group { padding: 1.4rem clamp(1.2rem, 2.2vw, 2.1rem) 0; border-top: 1px solid var(--line); border-left: 1px solid var(--line-soft); }
+      .menu__group:first-child { padding-left: 0; border-left: 0; }
+      .menu__group:last-child { padding-right: 0; }
+    }
+
+    /* Accessibilité : mouvement réduit */
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .js [data-enter],
+      .js .section--menu .menu__group,
+      .js .section--menu .menu__group::before {
+        animation: none;
+        transform: none;
+        transition: none;
+      }
+      .order-note__preview.is-pulsing,
+      .order-note__preview-text.is-nudged { animation: none; }
+      .menu__item:hover .menu__name { transform: none; }
+      .hearth__spark { animation: none; display: none; }
+      .btn:active, .contact-copy:active, .theme-toggle:active, .menu__filter-btn:active { transform: none; }
+      .theme-toggle__icon { transition: opacity 0.01ms; }
+    }
+
+    @media print {
+      .site-header { position: static; }
+      .hearth__sparks, .composer__actions, .contact-copy, .theme-toggle, .menu__filter { display: none; }
+    }
+  </style>
+</head>
+<body id="top">
+  <!-- Icônes SVG inline : jeu Lucide (trait 1,8) + glyphe officiel WhatsApp (Simple Icons, rempli). -->
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-map-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+    <symbol id="i-utensils" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></symbol>
+    <symbol id="i-wine" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 22h8"/><path d="M7 10h10"/><path d="M12 15v7"/><path d="M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+  <div class="top-sentinel" aria-hidden="true"></div>
+
+  <header class="site-header" data-header>
+    <div class="site-header__inner">
+      <a class="brand" href="#top" aria-label="Le Brasier de Mvog-Ada, retour en haut de page">
+        <svg class="brand__mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-flame"></use></svg>
+        <span>Le Brasier</span>
+      </a>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Navigation principale">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#menu">Carte</a></li>
+          <li><a class="site-nav__link" href="#soirees">Soirées live</a></li>
+          <li><a class="site-nav__link" href="#visite">Nous trouver</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="btn btn--ember btn--header" href="https://wa.me/237677767413?text=Bonjour%20Le%20Brasier%20de%20Mvog-Ada%2C%20je%20souhaite%20commander%20ou%20r%C3%A9server%20une%20table." target="_blank" rel="noopener noreferrer" aria-label="Commander ou réserver sur WhatsApp (nouvel onglet)">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg>
+          <span class="btn--header__label">WhatsApp<span class="sr-only"> (nouvel onglet)</span></span>
+        </a>
+        <button class="theme-toggle" type="button" aria-label="Passer en mode clair" aria-pressed="false" data-theme-toggle>
+          <svg class="theme-toggle__icon theme-toggle__sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-sun"></use></svg>
+          <svg class="theme-toggle__icon theme-toggle__moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-moon"></use></svg>
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Ouvrir le menu de navigation" data-nav-toggle>
+          <svg class="icon nav-toggle__open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-menu"></use></svg>
+          <svg class="icon nav-toggle__close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-x"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <h1 class="hero__title" id="hero-title" data-enter style="--enter-delay: 20ms">
+            <span class="hero__name">Le Brasier</span>
+            <span class="hero__place">de Mvog-Ada</span>
+          </h1>
+
+          <p class="hero__claim" data-enter style="--enter-delay: 70ms">
+            Grillades au feu de bois, cuisine camerounaise et musique live à Yaoundé.
+          </p>
+
+          <p class="hero__lead" data-enter style="--enter-delay: 110ms">
+            Un lieu simple et chaleureux pour manger autour de la braise, boire un verre et prolonger la soirée en musique ou au karaoké.
+          </p>
+
+          <div class="hero__actions" data-enter style="--enter-delay: 150ms">
+            <a class="btn btn--ember" href="https://wa.me/237677767413?text=Bonjour%20Le%20Brasier%20de%20Mvog-Ada%2C%20je%20souhaite%20commander%20ou%20r%C3%A9server%20une%20table." target="_blank" rel="noopener noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg>
+              Commander sur WhatsApp<span class="sr-only"> (nouvel onglet)</span>
+            </a>
+            <a class="btn btn--ghost" href="tel:+237677767413">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-phone"></use></svg>
+              Appeler le restaurant
+            </a>
+          </div>
+
+          <p class="hero__hours" data-enter style="--enter-delay: 190ms">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-clock"></use></svg>
+            <span class="hero__status" data-open-status></span>
+            <span>Tous les jours, <time datetime="11:00">11 h</time> – <time datetime="02:00">02 h</time> (horaires à confirmer)</span>
+          </p>
+        </div>
+
+        <div class="hero__visual" data-enter style="--enter-delay: 90ms">
+          <div class="hearth">
+            <div class="hearth__frame">
+              <svg class="hearth__art" viewBox="0 0 520 520" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                <defs>
+                  <radialGradient id="hb-halo" cx="50%" cy="46%" r="54%">
+                    <stop offset="0" stop-color="#FF6B2A" stop-opacity=".22"/>
+                    <stop offset=".55" stop-color="#FF6B2A" stop-opacity=".06"/>
+                    <stop offset="1" stop-color="#FF6B2A" stop-opacity="0"/>
+                  </radialGradient>
+                  <radialGradient id="hb-bed" cx="50%" cy="50%" r="50%">
+                    <stop offset="0" stop-color="#FFC17A" stop-opacity=".85"/>
+                    <stop offset=".45" stop-color="#FF6B2A" stop-opacity=".5"/>
+                    <stop offset="1" stop-color="#FF6B2A" stop-opacity="0"/>
+                  </radialGradient>
+                  <linearGradient id="hb-back" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#B83812"/>
+                    <stop offset=".55" stop-color="#E8541E"/>
+                    <stop offset="1" stop-color="#FF6B2A"/>
+                  </linearGradient>
+                  <linearGradient id="hb-front" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#FF9A4C"/>
+                    <stop offset=".5" stop-color="#FF6B2A"/>
+                    <stop offset="1" stop-color="#D94718"/>
+                  </linearGradient>
+                  <linearGradient id="hb-mid" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#FFD08C"/>
+                    <stop offset=".55" stop-color="#FF9646"/>
+                    <stop offset="1" stop-color="#FF6B2A"/>
+                  </linearGradient>
+                  <linearGradient id="hb-core" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#FFF1D8"/>
+                    <stop offset=".6" stop-color="#FFC57E"/>
+                    <stop offset="1" stop-color="#FF9646"/>
+                  </linearGradient>
+                </defs>
+
+                <circle cx="260" cy="260" r="244" fill="#1d1511"/>
+                <circle cx="260" cy="260" r="244" fill="url(#hb-halo)"/>
+                <circle cx="260" cy="260" r="232" fill="none" stroke="#8A6753" stroke-opacity=".68" stroke-width="1.4" stroke-linecap="round" stroke-dasharray=".5 9.5"/>
+                <circle cx="260" cy="260" r="216" fill="none" stroke="#FF6B2A" stroke-opacity=".8" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="145 1212" transform="rotate(-128 260 260)"/>
+                <circle cx="421" cy="404" r="2.6" fill="#FF6B2A"/>
+                <circle cx="260" cy="260" r="244" fill="none" stroke="#F5EDE0" stroke-opacity=".2"/>
+
+                <ellipse cx="260" cy="416" rx="164" ry="40" fill="url(#hb-bed)"/>
+
+                <g>
+                  <path d="M232 410 C196 408 174 382 178 350 C182 320 202 302 208 272 C212 250 206 226 194 204 C226 216 246 242 250 272 C262 248 272 228 286 210 C282 244 290 274 304 302 C318 332 322 372 300 396 C280 416 252 416 232 410 Z" fill="url(#hb-back)"/>
+                  <path d="M282 418 C238 416 212 388 214 354 C216 322 238 304 246 274 C252 248 246 222 232 198 C264 212 286 242 294 274 C302 234 302 182 318 82 C342 132 350 182 350 224 C362 212 372 196 378 178 C388 220 380 260 360 292 C376 286 388 274 396 258 C404 300 396 350 368 380 C348 402 318 420 282 418 Z" fill="url(#hb-front)"/>
+                  <path d="M286 410 C260 408 244 390 248 368 C252 346 270 332 278 306 C284 286 280 266 272 250 C294 264 308 288 310 312 C318 292 330 274 344 260 C344 290 356 314 358 342 C362 378 334 410 286 410 Z" fill="url(#hb-mid)"/>
+                  <path d="M292 406 C276 404 268 390 272 376 C276 360 292 350 296 334 C304 348 318 360 320 376 C322 394 310 408 292 406 Z" fill="url(#hb-core)"/>
+                </g>
+
+                <!-- Bûches facettées (style gravure éditoriale) -->
+                <g>
+                  <g transform="rotate(-15 308 404)">
+                    <path d="M234 392 L374 388 L384 404 L374 420 L236 422 L226 406 Z" fill="#2A1C15" stroke="#8A6753" stroke-width="1.35"/>
+                    <path d="M374 388 L384 404 L374 420 L366 404 Z" fill="#1B120E" stroke="#8A6753" stroke-width="1.15"/>
+                    <path d="M256 402h46M314 411h38" fill="none" stroke="#FF6B2A" stroke-width="2" stroke-linecap="round" opacity=".82"/>
+                  </g>
+                  <g transform="rotate(14 212 402)">
+                    <path d="M142 388 L280 390 L288 404 L278 418 L142 418 L134 403 Z" fill="#35241B" stroke="#8A6753" stroke-width="1.35"/>
+                    <path d="M280 390 L288 404 L278 418 L271 404 Z" fill="#221610" stroke="#8A6753" stroke-width="1.15"/>
+                    <path d="M164 399h38M212 409h42" fill="none" stroke="#FF6B2A" stroke-width="2" stroke-linecap="round" opacity=".82"/>
+                  </g>
+                </g>
+
+                <g>
+                  <circle cx="150" cy="425" r="2.8" fill="#FF8A3D"/>
+                  <circle cx="374" cy="424" r="2.4" fill="#FFC17A"/>
+                  <circle cx="198" cy="444" r="2.2" fill="#FF6B2A"/>
+                  <circle cx="330" cy="446" r="2.8" fill="#FF8A3D"/>
+                  <circle cx="262" cy="448" r="2" fill="#FFC17A"/>
+                </g>
+              </svg>
+
+              <div class="hearth__sparks" aria-hidden="true">
+                <span class="hearth__spark" style="--x: 43%; --y: 60%; --size: 4px; --rise: 168px; --drift: -16px; --dur: 9s; --delay: -2s;"></span>
+                <span class="hearth__spark hearth__spark--pale" style="--x: 51%; --y: 55%; --size: 3px; --rise: 185px; --drift: 12px; --dur: 11s; --delay: -6s;"></span>
+                <span class="hearth__spark" style="--x: 58%; --y: 61%; --size: 4px; --rise: 158px; --drift: 20px; --dur: 8.5s; --delay: -4s;"></span>
+                <span class="hearth__spark" style="--x: 47%; --y: 66%; --size: 3px; --rise: 142px; --drift: -22px; --dur: 10s; --delay: -8s;"></span>
+                <span class="hearth__spark hearth__spark--pale" style="--x: 61%; --y: 68%; --size: 3px; --rise: 170px; --drift: -10px; --dur: 12.5s; --delay: -3s;"></span>
+                <span class="hearth__spark" style="--x: 38%; --y: 68%; --size: 2.5px; --rise: 132px; --drift: 14px; --dur: 10.5s; --delay: -7.5s;"></span>
+                <span class="hearth__spark" style="--x: 54%; --y: 50%; --size: 2.5px; --rise: 148px; --drift: -8px; --dur: 13s; --delay: -10s;"></span>
+              </div>
+            </div>
+            <p class="hearth__caption">Tout commence par le feu.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--menu" id="menu" aria-labelledby="menu-title">
+      <div class="container section__inner">
+        <header class="section__head">
+          <h2 class="section__title" id="menu-title">La carte</h2>
+          <p class="section__lead">Des grillades au feu de bois, la cuisine camerounaise et de quoi boire, à partager autour de la table. La carte détaillée et les prix sont à confirmer avec l’établissement.</p>
+        </header>
+
+        <div class="menu__filter" role="group" aria-label="Filtrer les familles de la carte sur mobile">
+          <button class="menu__filter-btn" type="button" data-menu-filter="all" aria-pressed="true">Tout</button>
+          <button class="menu__filter-btn" type="button" data-menu-filter="grillades" aria-pressed="false">Grillades</button>
+          <button class="menu__filter-btn" type="button" data-menu-filter="cuisine" aria-pressed="false">Cuisine locale</button>
+          <button class="menu__filter-btn" type="button" data-menu-filter="boissons" aria-pressed="false">Boissons</button>
+        </div>
+
+        <div class="menu__groups">
+          <div class="menu__group" data-menu-group="grillades" style="--col: 0;">
+            <div class="menu__group-head">
+              <span class="menu__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-flame"></use></svg></span>
+              <h3 class="menu__group-title">Grillades</h3>
+            </div>
+            <p class="menu__desc">La spécialité de la maison : des pièces cuites au feu de bois, à partager ou à garder pour soi.</p>
+            <ul class="menu__list">
+              <li class="menu__item">
+                <span class="menu__info"><span class="menu__name">Grillade au feu de bois</span><span class="menu__pending">nom à confirmer</span></span>
+                <span class="menu__price">à confirmer</span>
+              </li>
+              <li class="menu__item">
+                <span class="menu__info"><span class="menu__name">Spécialité grillée</span><span class="menu__pending">nom à confirmer</span></span>
+                <span class="menu__price">à confirmer</span>
+              </li>
+              <li class="menu__item">
+                <span class="menu__info"><span class="menu__name">Assortiment à partager</span><span class="menu__pending">nom à confirmer</span></span>
+                <span class="menu__price">à confirmer</span>
+              </li>
+            </ul>
+            <a class="menu__ask" href="#commander" data-preset-intent="Commander" data-preset-note="Grillades au feu de bois (merci pour la carte du jour et les prix)">Demander les grillades du jour</a>
+          </div>
+
+          <div class="menu__group" data-menu-group="cuisine" style="--col: 1;">
+            <div class="menu__group-head">
+              <span class="menu__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-utensils"></use></svg></span>
+              <h3 class="menu__group-title">Cuisine locale</h3>
+            </div>
+            <p class="menu__desc">La cuisine camerounaise, à découvrir ou à retrouver autour de la table.</p>
+            <ul class="menu__list">
+              <li class="menu__item">
+                <span class="menu__info"><span class="menu__name">Plat camerounais</span><span class="menu__pending">nom à confirmer</span></span>
+                <span class="menu__price">à confirmer</span>
+              </li>
+              <li class="menu__item">
+                <span class="menu__info"><span class="menu__name">Spécialité locale</span><span class="menu__pending">nom à confirmer</span></span>
+                <span class="menu__price">à confirmer</span>
+              </li>
+              <li class="menu__item">
+                <span class="menu__info"><span class="menu__name">Accompagnement traditionnel</span><span class="menu__pending">nom à confirmer</span></span>
+                <span class="menu__price">à confirmer</span>
+              </li>
+            </ul>
+            <a class="menu__ask" href="#commander" data-preset-intent="Commander" data-preset-note="Cuisine camerounaise du jour (merci pour les plats disponibles et les prix)">Demander les plats du jour</a>
+          </div>
+
+          <div class="menu__group" data-menu-group="boissons" style="--col: 2;">
+            <div class="menu__group-head">
+              <span class="menu__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-wine"></use></svg></span>
+              <h3 class="menu__group-title">Boissons</h3>
+            </div>
+            <p class="menu__desc">De quoi accompagner le repas et faire durer la soirée.</p>
+            <ul class="menu__list">
+              <li class="menu__item">
+                <span class="menu__info"><span class="menu__name">Boisson fraîche</span><span class="menu__pending">nom à confirmer</span></span>
+                <span class="menu__price">à confirmer</span>
+              </li>
+              <li class="menu__item">
+                <span class="menu__info"><span class="menu__name">Boisson chaude</span><span class="menu__pending">nom à confirmer</span></span>
+                <span class="menu__price">à confirmer</span>
+              </li>
+              <li class="menu__item">
+                <span class="menu__info"><span class="menu__name">Boisson de la maison</span><span class="menu__pending">nom à confirmer</span></span>
+                <span class="menu__price">à confirmer</span>
+              </li>
+            </ul>
+            <a class="menu__ask" href="#commander" data-preset-intent="Réserver" data-preset-note="Table et boissons pour la soirée">Préparer une table</a>
+          </div>
+        </div>
+
+        <aside class="order-note" id="commander" aria-labelledby="order-title">
+          <div>
+            <h3 class="order-note__title" id="order-title">Commander ou réserver</h3>
+            <p class="order-note__text">Composez votre demande ci-contre pour ouvrir WhatsApp avec un message prêt à envoyer. L’équipe du Brasier vous confirme la disponibilité, les plats du jour et le prix avant de valider.</p>
+            <div class="order-note__preview" id="composer-preview-box" aria-live="polite">
+              <span class="order-note__preview-label">Aperçu du message WhatsApp</span>
+              <p class="order-note__preview-text" id="composer-preview">Bonjour Le Brasier de Mvog-Ada, je souhaite réserver une table pour 2 personnes.</p>
+            </div>
+          </div>
+
+          <form
+            class="composer"
+            id="whatsapp-composer"
+            action="https://wa.me/237677767413"
+            method="get"
+            target="_blank"
+            toolname="prepare_whatsapp_inquiry"
+            tooldescription="Prépare un message WhatsApp de réservation de table, de commande ou de demande de programme live pour Le Brasier de Mvog-Ada et retourne l'URL wa.me correspondante."
+          >
+            <fieldset class="composer__fieldset">
+              <legend class="composer__legend">Votre demande</legend>
+              <div class="composer__radios">
+                <label class="composer__chip">
+                  <input type="radio" name="intent" value="Réserver" checked>
+                  <span>Réserver une table</span>
+                </label>
+                <label class="composer__chip">
+                  <input type="radio" name="intent" value="Commander">
+                  <span>Commander</span>
+                </label>
+                <label class="composer__chip">
+                  <input type="radio" name="intent" value="Programme">
+                  <span>Programme live</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="composer__row">
+              <div class="composer__field">
+                <label class="composer__label" for="inquiry-guests">Personnes</label>
+                <input class="composer__input" id="inquiry-guests" name="guests" type="number" min="1" max="40" value="2" inputmode="numeric">
+              </div>
+              <div class="composer__field">
+                <label class="composer__label" for="inquiry-time">Jour et heure souhaités</label>
+                <input class="composer__input" id="inquiry-time" name="time" type="text" placeholder="Ex. ce soir vers 20 h" autocomplete="off">
+              </div>
+            </div>
+
+            <div class="composer__field">
+              <label class="composer__label" for="inquiry-notes">Précision (optionnel)</label>
+              <input class="composer__input" id="inquiry-notes" name="notes" type="text" placeholder="Ex. grillades, plat camerounais, karaoké" autocomplete="off">
+            </div>
+
+            <input type="hidden" id="inquiry-text-field" name="text" value="Bonjour Le Brasier de Mvog-Ada, je souhaite réserver une table pour 2 personnes.">
+
+            <div class="composer__actions">
+              <a class="btn btn--ember" id="whatsapp-send" href="https://wa.me/237677767413?text=Bonjour%20Le%20Brasier%20de%20Mvog-Ada%2C%20je%20souhaite%20r%C3%A9server%20une%20table%20pour%202%20personnes." target="_blank" rel="noopener noreferrer">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg>
+                Envoyer sur WhatsApp<span class="sr-only"> (nouvel onglet)</span>
+              </a>
+              <button class="btn btn--ghost" type="button" id="copy-message-btn">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-copy"></use></svg>
+                Copier le message
+              </button>
+            </div>
+            <p class="composer__feedback" id="composer-feedback" aria-live="polite"></p>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section--soirees" id="soirees" aria-labelledby="soirees-title">
+      <div class="container section__inner">
+        <header class="section__head">
+          <h2 class="section__title" id="soirees-title">Soirées live et karaoké</h2>
+          <p class="section__lead">La musique fait partie de la soirée. Groupes en live et karaoké rythment les soirées du Brasier ; le programme et les horaires exacts sont à confirmer avec l’équipe.</p>
+        </header>
+
+        <div class="soirees__grid">
+          <article class="soiree" aria-labelledby="soiree-live-title">
+            <div class="soiree__head">
+              <svg class="soiree__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-music"></use></svg>
+              <h3 class="soiree__title" id="soiree-live-title">Musique live</h3>
+            </div>
+            <p class="soiree__text">Des groupes en live se produisent au Brasier pour accompagner votre repas et prolonger la soirée. Demandez le programme des prochaines dates.</p>
+            <p class="soiree__meta">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-calendar"></use></svg>
+              Jours et horaires à confirmer
+            </p>
+          </article>
+
+          <article class="soiree" aria-labelledby="soiree-karaoke-title">
+            <div class="soiree__head">
+              <svg class="soiree__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-mic"></use></svg>
+              <h3 class="soiree__title" id="soiree-karaoke-title">Karaoké</h3>
+            </div>
+            <p class="soiree__text">Prenez le micro, choisissez votre morceau et faites chanter la salle. Les dates des prochaines soirées karaoké sont à confirmer.</p>
+            <p class="soiree__meta">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-calendar"></use></svg>
+              Dates et horaires à confirmer
+            </p>
+          </article>
+        </div>
+
+        <div class="soirees__actions">
+          <a class="btn btn--ghost" href="https://wa.me/237677767413?text=Bonjour%2C%20pouvez-vous%20me%20communiquer%20le%20programme%20des%20soir%C3%A9es%20live%20et%20karaok%C3%A9%20%3F" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg>
+            Demander le programme des soirées<span class="sr-only"> (nouvel onglet)</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--visite" id="visite" aria-labelledby="visite-title">
+      <div class="container section__inner">
+        <header class="section__head">
+          <h2 class="section__title" id="visite-title">Nous trouver</h2>
+          <p class="section__lead">Le Brasier se trouve à Mvog-Ada, à Yaoundé. Appelez-nous ou écrivez-nous sur WhatsApp pour préparer votre venue ; l’adresse exacte est à confirmer avec l’établissement.</p>
+        </header>
+
+        <div class="visite__grid">
+          <div class="visite__contact">
+            <address>
+              <p class="visite__place"><span>Mvog-Ada</span><span>Yaoundé, Cameroun</span></p>
+              <p class="visite__pending">Adresse exacte : à confirmer (repère GPS : 3.8627429, 11.5253929)</p>
+            </address>
+
+            <ul class="contact-list">
+              <li>
+                <a class="contact-link" href="https://www.google.com/maps/search/?api=1&amp;query=3.8627429%2C11.5253929" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-map-pin"></use></svg>
+                  <span>Voir sur Google Maps<span class="sr-only"> (nouvel onglet)</span></span>
+                  <svg class="icon icon--ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg>
+                </a>
+              </li>
+              <li>
+                <a class="contact-link" href="tel:+237677767413">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-phone"></use></svg>
+                  <span>+237&nbsp;677&nbsp;76&nbsp;74&nbsp;13</span>
+                </a>
+                <button class="contact-copy" type="button" data-copy-phone="+237677767413" aria-label="Copier le numéro de téléphone +237 677 76 74 13">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-copy"></use></svg>
+                  <span>Copier</span>
+                </button>
+              </li>
+              <li>
+                <a class="contact-link" href="https://wa.me/237677767413?text=Bonjour%20Le%20Brasier%2C%20j%27ai%20une%20question." target="_blank" rel="noopener noreferrer">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg>
+                  <span>Écrire sur WhatsApp<span class="sr-only"> (nouvel onglet)</span></span>
+                </a>
+              </li>
+            </ul>
+
+            <p class="visite__foot" id="phone-copy-feedback" aria-live="polite">Commandes et réservations par téléphone ou sur WhatsApp.</p>
+          </div>
+
+          <div class="hours" role="group" aria-labelledby="hours-title">
+            <div class="hours__head">
+              <h3 class="hours__title" id="hours-title">Horaires d’ouverture</h3>
+              <span class="hours__live" data-open-badge></span>
+            </div>
+            <dl class="hours__list">
+              <div class="hours__row" data-day="1"><dt class="hours__day">Lundi</dt><dd class="hours__time"><time datetime="11:00">11 h</time> – <time datetime="02:00">02 h</time></dd></div>
+              <div class="hours__row" data-day="2"><dt class="hours__day">Mardi</dt><dd class="hours__time"><time datetime="11:00">11 h</time> – <time datetime="02:00">02 h</time></dd></div>
+              <div class="hours__row" data-day="3"><dt class="hours__day">Mercredi</dt><dd class="hours__time"><time datetime="11:00">11 h</time> – <time datetime="02:00">02 h</time></dd></div>
+              <div class="hours__row" data-day="4"><dt class="hours__day">Jeudi</dt><dd class="hours__time"><time datetime="11:00">11 h</time> – <time datetime="02:00">02 h</time></dd></div>
+              <div class="hours__row" data-day="5"><dt class="hours__day">Vendredi</dt><dd class="hours__time"><time datetime="11:00">11 h</time> – <time datetime="02:00">02 h</time></dd></div>
+              <div class="hours__row" data-day="6"><dt class="hours__day">Samedi</dt><dd class="hours__time"><time datetime="11:00">11 h</time> – <time datetime="02:00">02 h</time></dd></div>
+              <div class="hours__row" data-day="0"><dt class="hours__day">Dimanche</dt><dd class="hours__time"><time datetime="11:00">11 h</time> – <time datetime="02:00">02 h</time></dd></div>
+            </dl>
+            <p class="hours__note">Horaires (heure de Yaoundé, UTC+1) à confirmer avec l’établissement.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <p class="site-footer__name">Le Brasier <em>de Mvog-Ada</em></p>
+        <p class="site-footer__tagline">Grillades au feu de bois et musique live à <span class="nowrap">Mvog-Ada</span>, Yaoundé.</p>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Liens de pied de page">
+        <ul>
+          <li><a href="#menu">Carte</a></li>
+          <li><a href="#commander">Commander</a></li>
+          <li><a href="#soirees">Soirées live</a></li>
+          <li><a href="#visite">Nous trouver</a></li>
+          <li><a href="llms.txt">llms.txt</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__legal">
+        <p>© 2026 Le Brasier de Mvog-Ada. Tous droits réservés.</p>
+        <p class="site-footer__credit">Site réalisé par Next Lens</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module">
+    const PHONE = '+237677767413';
+    const WA_BASE = 'https://wa.me/237677767413';
+    const THEME_KEY = 'brasier-theme';
+
+    const root = document.documentElement;
+    const header = document.querySelector('[data-header]');
+    const toggle = document.querySelector('[data-nav-toggle]');
+    const nav = document.querySelector('#primary-nav');
+    const sentinel = document.querySelector('.top-sentinel');
+    const themeBtn = document.querySelector('[data-theme-toggle]');
+    const themeMeta = document.querySelector('meta[name="theme-color"]');
+    const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+    // Gestion du thème clair (Pierre & Cendre) / sombre (Braise nocturne)
+    const syncThemeUi = (theme) => {
+      root.setAttribute('data-theme', theme);
+      if (themeMeta) themeMeta.setAttribute('content', theme === 'light' ? '#EDE8E0' : '#16110E');
+      if (themeBtn) {
+        const isLight = theme === 'light';
+        themeBtn.setAttribute('aria-pressed', String(isLight));
+        themeBtn.setAttribute('aria-label', isLight ? 'Passer en mode sombre' : 'Passer en mode clair');
+      }
+    };
+
+    const setTheme = (nextTheme, originEl = themeBtn) => {
+      const normalized = nextTheme === 'light' ? 'light' : 'dark';
+      const current = root.getAttribute('data-theme') || 'dark';
+      if (normalized === current) return normalized;
+
+      try { localStorage.setItem(THEME_KEY, normalized); } catch {}
+      const commit = () => {
+        syncThemeUi(normalized);
+      };
+
+      if (typeof document.startViewTransition === 'function' && !reducedMotionQuery.matches && originEl) {
+        const rect = originEl.getBoundingClientRect();
+        const x = rect.left + rect.width / 2;
+        const y = rect.top + rect.height / 2;
+        const maxRadius = Math.hypot(
+          Math.max(x, window.innerWidth - x),
+          Math.max(y, window.innerHeight - y)
+        );
+        const transition = document.startViewTransition(commit);
+        transition.ready.then(() => {
+          document.documentElement.animate(
+            {
+              clipPath: [
+                `circle(0px at ${x}px ${y}px)`,
+                `circle(${maxRadius}px at ${x}px ${y}px)`
+              ]
+            },
+            {
+              duration: 420,
+              easing: 'cubic-bezier(0.22, 0.68, 0.16, 1)',
+              pseudoElement: '::view-transition-new(root)'
+            }
+          );
+        }).catch(() => {});
+      } else {
+        commit();
+      }
+      return normalized;
+    };
+
+    syncThemeUi(root.getAttribute('data-theme') === 'light' ? 'light' : 'dark');
+    if (themeBtn) {
+      themeBtn.addEventListener('click', () => {
+        const current = root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+        setTheme(current === 'light' ? 'dark' : 'light', themeBtn);
+      });
+    }
+
+    // Fond de l'en-tête au scroll via IntersectionObserver
+    if (header && sentinel && 'IntersectionObserver' in window) {
+      const headerObserver = new IntersectionObserver(([entry]) => {
+        header.classList.toggle('is-scrolled', !entry.isIntersecting);
+      }, { threshold: 0 });
+      headerObserver.observe(sentinel);
+    } else if (header) {
+      header.classList.add('is-scrolled');
+    }
+
+    // Menu mobile accessible
+    if (header && toggle && nav) {
+      const setMenu = (open) => {
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.setAttribute('aria-label', open ? 'Fermer le menu de navigation' : 'Ouvrir le menu de navigation');
+        nav.classList.toggle('is-open', open);
+      };
+      const isOpen = () => toggle.getAttribute('aria-expanded') === 'true';
+
+      toggle.addEventListener('click', () => setMenu(!isOpen()));
+      nav.addEventListener('click', (event) => {
+        if (event.target instanceof Element && event.target.closest('a')) setMenu(false);
+      });
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && isOpen()) {
+          setMenu(false);
+          toggle.focus();
+        }
+      });
+      document.addEventListener('pointerdown', (event) => {
+        if (isOpen() && event.target instanceof Node && !header.contains(event.target)) setMenu(false);
+      });
+      window.matchMedia('(min-width: 768px)').addEventListener('change', (event) => {
+        if (event.matches) setMenu(false);
+      });
+    }
+
+    // Scroll-spy déterministe
+    const navLinks = Array.from(document.querySelectorAll('.site-nav__link[href^="#"]'));
+    const trackedSections = navLinks
+      .map((link) => ({ link, el: document.querySelector(link.getAttribute('href')) }))
+      .filter((item) => item.el);
+
+    if (trackedSections.length) {
+      let ticking = false;
+      const updateActiveNav = () => {
+        ticking = false;
+        const headerHeight = header ? header.getBoundingClientRect().height : 64;
+        const marker = window.scrollY + headerHeight + Math.min(180, window.innerHeight * 0.25);
+        const nearBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 24;
+
+        let activeId = null;
+        if (nearBottom) {
+          activeId = trackedSections[trackedSections.length - 1].el.id;
+        } else {
+          for (const { el } of trackedSections) {
+            if (el.offsetTop <= marker) activeId = el.id;
+          }
+        }
+
+        for (const { link, el } of trackedSections) {
+          if (el.id === activeId) link.setAttribute('aria-current', 'location');
+          else link.removeAttribute('aria-current');
+        }
+      };
+
+      const onScroll = () => {
+        if (!ticking) {
+          ticking = true;
+          requestAnimationFrame(updateActiveNav);
+        }
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll, { passive: true });
+      updateActiveNav();
+    }
+
+    // Animation d'entrée éditoriale de La carte (jamais d'opacity: 0)
+    const menuSection = document.querySelector('.section--menu');
+    if (menuSection) {
+      const enterMenu = () => menuSection.classList.add('is-entered');
+      if (reducedMotionQuery.matches || root.classList.contains('has-hash') || !('IntersectionObserver' in window)) {
+        enterMenu();
+      } else {
+        const menuObserver = new IntersectionObserver((entries, obs) => {
+          if (entries.some((e) => e.isIntersecting)) {
+            enterMenu();
+            obs.disconnect();
+          }
+        }, { threshold: 0.08 });
+        menuObserver.observe(menuSection);
+      }
+    }
+
+    // Filtre mobile des 3 familles de la carte
+    const filterButtons = Array.from(document.querySelectorAll('[data-menu-filter]'));
+    const menuGroups = Array.from(document.querySelectorAll('[data-menu-group]'));
+    if (filterButtons.length && menuGroups.length) {
+      const applyMenuFilter = (family) => {
+        for (const btn of filterButtons) {
+          btn.setAttribute('aria-pressed', String(btn.getAttribute('data-menu-filter') === family));
+        }
+        for (const group of menuGroups) {
+          const match = family === 'all' || group.getAttribute('data-menu-group') === family;
+          group.hidden = !match;
+        }
+      };
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const family = btn.getAttribute('data-menu-filter') || 'all';
+          if (typeof document.startViewTransition === 'function' && !reducedMotionQuery.matches) {
+            document.startViewTransition(() => applyMenuFilter(family));
+          } else {
+            applyMenuFilter(family);
+          }
+        });
+      });
+    }
+
+    // Statut d'ouverture en direct à l'heure de Yaoundé (Africa/Douala, UTC+1)
+    const getYaoundeStatus = () => {
+      try {
+        const now = new Date();
+        const parts = new Intl.DateTimeFormat('en-GB', {
+          timeZone: 'Africa/Douala',
+          weekday: 'short',
+          hour: '2-digit',
+          minute: '2-digit',
+          hour12: false
+        }).formatToParts(now);
+        const map = Object.fromEntries(parts.map((p) => [p.type, p.value]));
+        const dayLookup = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+        const day = dayLookup[map.weekday] ?? now.getDay();
+        const hour = Number(map.hour);
+        const minute = Number(map.minute);
+        const isOpen = hour >= 11 || hour < 2;
+        return {
+          isOpen,
+          day,
+          timeLabel: `${String(hour).padStart(2, '0')} h ${String(minute).padStart(2, '0')}`,
+          label: isOpen ? 'Ouvert maintenant · ferme à 02 h' : 'Fermé actuellement · ouvre à 11 h'
+        };
+      } catch {
+        return { isOpen: null, day: null, timeLabel: null, label: '' };
+      }
+    };
+
+    const status = getYaoundeStatus();
+    if (status.label) {
+      const heroStatus = document.querySelector('[data-open-status]');
+      const hoursBadge = document.querySelector('[data-open-badge]');
+      if (heroStatus) heroStatus.textContent = status.label;
+      if (hoursBadge) hoursBadge.textContent = status.isOpen ? 'Ouvert' : 'Fermé';
+      if (status.day !== null) {
+        const row = document.querySelector(`.hours__row[data-day="${status.day}"]`);
+        if (row) {
+          row.classList.add('is-today');
+          row.setAttribute('aria-current', 'date');
+        }
+      }
+    }
+
+    // Compositeur de message WhatsApp + micro-animation de mise à jour
+    const composerForm = document.querySelector('#whatsapp-composer');
+    const guestsInput = document.querySelector('#inquiry-guests');
+    const timeInput = document.querySelector('#inquiry-time');
+    const notesInput = document.querySelector('#inquiry-notes');
+    const previewBox = document.querySelector('#composer-preview-box');
+    const previewEl = document.querySelector('#composer-preview');
+    const hiddenTextEl = document.querySelector('#inquiry-text-field');
+    const sendLink = document.querySelector('#whatsapp-send');
+    const copyMsgBtn = document.querySelector('#copy-message-btn');
+    const composerFeedback = document.querySelector('#composer-feedback');
+
+    const buildInquiryMessage = ({ intent, guests, time, notes } = {}) => {
+      const selectedIntent = intent || composerForm?.querySelector('input[name="intent"]:checked')?.value || 'Réserver';
+      const rawGuests = guests ?? guestsInput?.value ?? '2';
+      const count = Math.max(1, Math.min(40, parseInt(String(rawGuests), 10) || 2));
+      const cleanTime = (time ?? timeInput?.value ?? '').trim();
+      const cleanNotes = (notes ?? notesInput?.value ?? '').trim();
+
+      let base;
+      if (selectedIntent === 'Programme') {
+        base = 'Bonjour Le Brasier de Mvog-Ada, pouvez-vous me communiquer le programme des soirées live et karaoké ?';
+      } else if (selectedIntent === 'Commander') {
+        base = `Bonjour Le Brasier de Mvog-Ada, je souhaite commander pour ${count} ${count > 1 ? 'personnes' : 'personne'}`;
+      } else {
+        base = `Bonjour Le Brasier de Mvog-Ada, je souhaite réserver une table pour ${count} ${count > 1 ? 'personnes' : 'personne'}`;
+      }
+
+      if (selectedIntent !== 'Programme' && cleanTime) base += ` (${cleanTime})`;
+      if (selectedIntent !== 'Programme') base += '.';
+      if (cleanNotes) base += ` Précision : ${cleanNotes}.`;
+
+      return {
+        intent: selectedIntent,
+        guests: count,
+        time: cleanTime,
+        notes: cleanNotes,
+        message: base,
+        url: `${WA_BASE}?text=${encodeURIComponent(base)}`
+      };
+    };
+
+    const triggerPreviewNudge = () => {
+      if (!previewEl || reducedMotionQuery.matches) return;
+      previewEl.classList.remove('is-nudged');
+      void previewEl.offsetWidth;
+      previewEl.classList.add('is-nudged');
+    };
+
+    const triggerPreviewPulse = () => {
+      if (!previewBox || reducedMotionQuery.matches) return;
+      previewBox.classList.remove('is-pulsing');
+      void previewBox.offsetWidth;
+      previewBox.classList.add('is-pulsing');
+    };
+
+    const syncComposer = (override, { animate = false } = {}) => {
+      if (!composerForm) return null;
+      if (override?.intent) {
+        const radio = composerForm.querySelector(`input[name="intent"][value="${override.intent}"]`);
+        if (radio) radio.checked = true;
+      }
+      if (override?.guests !== undefined && guestsInput) guestsInput.value = String(override.guests);
+      if (override?.time !== undefined && timeInput) timeInput.value = override.time;
+      if (override?.notes !== undefined && notesInput) notesInput.value = override.notes;
+
+      const built = buildInquiryMessage();
+      const changed = previewEl && previewEl.textContent !== built.message;
+      if (previewEl) previewEl.textContent = built.message;
+      if (hiddenTextEl) hiddenTextEl.value = built.message;
+      if (sendLink) sendLink.href = built.url;
+      if (changed && animate) triggerPreviewNudge();
+      return built;
+    };
+
+    if (composerForm) {
+      composerForm.addEventListener('input', () => syncComposer(undefined, { animate: true }));
+      composerForm.addEventListener('change', () => syncComposer(undefined, { animate: true }));
+      composerForm.addEventListener('submit', (event) => {
+        event.preventDefault();
+        const built = syncComposer();
+        if (built) window.open(built.url, '_blank', 'noopener,noreferrer');
+      });
+      syncComposer();
+    }
+
+    // Raccourcis depuis La carte vers le compositeur avec impulsion visuelle
+    document.querySelectorAll('[data-preset-intent]').forEach((anchor) => {
+      anchor.addEventListener('click', () => {
+        syncComposer(
+          {
+            intent: anchor.getAttribute('data-preset-intent') || 'Commander',
+            notes: anchor.getAttribute('data-preset-note') || ''
+          },
+          { animate: true }
+        );
+        triggerPreviewPulse();
+      });
+    });
+
+    // Copier le message préparé ou le numéro de téléphone
+    const copyText = async (text, onSuccess, onError) => {
+      try {
+        if (navigator.clipboard?.writeText) {
+          await navigator.clipboard.writeText(text);
+          onSuccess();
+          return;
+        }
+      } catch {}
+      onError();
+    };
+
+    if (copyMsgBtn && composerFeedback) {
+      copyMsgBtn.addEventListener('click', () => {
+        const built = syncComposer();
+        if (!built) return;
+        copyText(
+          built.message,
+          () => { composerFeedback.textContent = 'Message copié. Vous pouvez le coller dans WhatsApp.'; },
+          () => { composerFeedback.textContent = 'Copie automatique indisponible ; utilisez le bouton Envoyer sur WhatsApp.'; }
+        );
+      });
+    }
+
+    const phoneCopyBtn = document.querySelector('[data-copy-phone]');
+    const phoneFeedback = document.querySelector('#phone-copy-feedback');
+    if (phoneCopyBtn && phoneFeedback) {
+      phoneCopyBtn.addEventListener('click', () => {
+        const value = phoneCopyBtn.getAttribute('data-copy-phone') || PHONE;
+        copyText(
+          value,
+          () => {
+            phoneCopyBtn.classList.add('is-copied');
+            phoneCopyBtn.querySelector('span').textContent = 'Copié';
+            phoneCopyBtn.querySelector('use')?.setAttribute('href', '#i-check');
+            phoneFeedback.textContent = 'Numéro copié : +237 677 76 74 13.';
+          },
+          () => {
+            phoneFeedback.textContent = 'Numéro : +237 677 76 74 13 (copie manuelle requise).';
+          }
+        );
+      });
+    }
+
+    // Navigation agentique WebMCP
+    if ('modelContext' in navigator && typeof navigator.modelContext?.registerTool === 'function') {
+      const wrapResult = (payload) => ({
+        content: [{ type: 'text', text: JSON.stringify(payload, null, 2) }]
+      });
+
+      try {
+        navigator.modelContext.registerTool({
+          name: 'get_restaurant_info',
+          description: 'Retourne les informations vérifiées du restaurant Le Brasier de Mvog-Ada (quartier, coordonnées GPS, téléphone, WhatsApp, familles de carte, thème actif, statuts confirmés vs à confirmer).',
+          inputSchema: { type: 'object', properties: {}, additionalProperties: false },
+          execute: async () => wrapResult({
+            name: 'Le Brasier de Mvog-Ada',
+            city: 'Yaoundé',
+            neighborhood: 'Mvog-Ada',
+            country: 'CM',
+            streetAddress: 'À confirmer',
+            coordinates: { latitude: 3.8627429, longitude: 11.5253929 },
+            mapsUrl: 'https://www.google.com/maps/search/?api=1&query=3.8627429%2C11.5253929',
+            telephone: '+237677767413',
+            whatsappBaseUrl: WA_BASE,
+            theme: root.getAttribute('data-theme') || 'dark',
+            hours: { schedule: '11:00–02:00 tous les jours', timezone: 'Africa/Douala', confirmed: false },
+            menuCategories: ['Grillades', 'Cuisine locale', 'Boissons'],
+            menuDishesAndPricesConfirmed: false,
+            entertainment: ['Musique live (jours et horaires à confirmer)', 'Karaoké (dates et horaires à confirmer)']
+          })
+        });
+
+        navigator.modelContext.registerTool({
+          name: 'check_opening_status',
+          description: "Vérifie si Le Brasier de Mvog-Ada est théoriquement ouvert selon l'heure actuelle à Yaoundé (Africa/Douala) et les horaires affichés (11 h – 02 h, à confirmer).",
+          inputSchema: { type: 'object', properties: {}, additionalProperties: false },
+          execute: async () => wrapResult({
+            timezone: 'Africa/Douala',
+            ...getYaoundeStatus(),
+            hoursConfirmed: false
+          })
+        });
+
+        navigator.modelContext.registerTool({
+          name: 'prepare_whatsapp_inquiry',
+          description: 'Met à jour le compositeur de demande WhatsApp sur la page et retourne le message prêt ainsi que le lien wa.me.',
+          inputSchema: {
+            type: 'object',
+            properties: {
+              intent: { type: 'string', enum: ['Réserver', 'Commander', 'Programme'] },
+              guests: { type: 'integer', minimum: 1, maximum: 40 },
+              time: { type: 'string' },
+              notes: { type: 'string' }
+            },
+            additionalProperties: false
+          },
+          execute: async (args = {}) => {
+            const built = syncComposer(args, { animate: true });
+            triggerPreviewPulse();
+            return wrapResult({
+              ...built,
+              confirmationNote: "Le message prépare une demande WhatsApp ; la disponibilité et le prix sont confirmés par l'équipe."
+            });
+          }
+        });
+
+        navigator.modelContext.registerTool({
+          name: 'set_theme',
+          description: 'Bascule ou définit le thème visuel de la page entre le mode sombre (Braise nocturne) et le mode clair (Pierre & Cendre).',
+          inputSchema: {
+            type: 'object',
+            properties: {
+              theme: { type: 'string', enum: ['dark', 'light', 'toggle'] }
+            },
+            required: ['theme'],
+            additionalProperties: false
+          },
+          execute: async ({ theme } = {}) => {
+            const current = root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+            const target = theme === 'toggle' ? (current === 'light' ? 'dark' : 'light') : theme;
+            const applied = setTheme(target);
+            return wrapResult({ theme: applied });
+          }
+        });
+      } catch {}
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<!--
+  Page 404 — Le Brasier de Mvog-Ada
+  TODO : remplacer https://www.example.com/ par le domaine définitif dans le lien « Retour à l’accueil »
+  (ou conserver « / » si le site est servi à la racine du domaine).
+  Les polices sont chargées avec un chemin absolu (/fonts/...) : le site doit être déployé à la racine.
+-->
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <script>
+    (() => {
+      const root = document.documentElement;
+      let theme = 'dark';
+      try {
+        const saved = localStorage.getItem('brasier-theme');
+        if (saved === 'light' || saved === 'dark') theme = saved;
+        else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) theme = 'light';
+      } catch {}
+      root.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page introuvable (404) | Le Brasier de Mvog-Ada</title>
+  <meta name="description" content="La page demandée n’existe pas ou a été déplacée. Retrouvez Le Brasier de Mvog-Ada : carte, soirées live et karaoké, accès et contact.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#16110E">
+  <meta name="color-scheme" content="dark light">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <style>
+    @font-face {
+      font-family: "Fraunces";
+      src: url("/fonts/fraunces-600.woff2") format("woff2");
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Fraunces";
+      src: url("/fonts/fraunces-500-italic.woff2") format("woff2");
+      font-weight: 500;
+      font-style: italic;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Instrument Sans";
+      src: url("/fonts/instrument-sans-var.woff2") format("woff2");
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Fraunces Fallback";
+      src: local("Times New Roman"), local("Liberation Serif"), local("Georgia");
+      size-adjust: 91.6%;
+    }
+    @font-face {
+      font-family: "Instrument Fallback";
+      src: local("Arial"), local("Liberation Sans"), local("Helvetica Neue");
+      size-adjust: 101.1%;
+    }
+    :root {
+      --bg: #16110E;
+      --ink: #F5EDE0;
+      --ink-muted: #CDBFB0;
+      --accent: #FF6B2A;
+      --accent-ink: #16110E;
+      --accent-hover-tint: rgba(255, 107, 42, 0.08);
+      --border-ghost: rgba(245, 237, 224, 0.42);
+      --line: rgba(138, 103, 83, 0.36);
+      --scroll-thumb: rgba(138, 103, 83, 0.56);
+      --ease-out: cubic-bezier(0.22, 0.68, 0.16, 1);
+    }
+    :root[data-theme="light"] {
+      color-scheme: light;
+      --bg: #EDE8E0;
+      --ink: #191310;
+      --ink-muted: #54463D;
+      --accent: #B83A08;
+      --accent-ink: #FAF5EE;
+      --accent-hover-tint: rgba(184, 58, 8, 0.07);
+      --border-ghost: rgba(25, 19, 16, 0.34);
+      --line: rgba(122, 99, 85, 0.34);
+      --scroll-thumb: rgba(122, 99, 85, 0.55);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    * { margin: 0; }
+    html {
+      background: var(--bg);
+      color-scheme: dark;
+      accent-color: var(--accent);
+      scrollbar-color: var(--scroll-thumb) var(--bg);
+      scrollbar-width: thin;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+    }
+    html[data-theme="light"] { color-scheme: light; }
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      min-height: 100svh;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Instrument Sans", "Instrument Fallback", Arial, "Helvetica Neue", sans-serif;
+      font-size: 1.0625rem;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      caret-color: var(--accent);
+    }
+    a { color: inherit; text-decoration: none; cursor: pointer; }
+    :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+    ::selection { background: var(--accent); color: var(--accent-ink); }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    .skip-link {
+      position: absolute;
+      left: 0.75rem;
+      top: 0.75rem;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      padding: 0.6rem 1rem;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 600;
+      border-radius: 6px;
+      transform: translateY(-180%);
+      transition: transform 0.18s var(--ease-out);
+    }
+    .skip-link:focus-visible { transform: none; }
+    .wrap {
+      width: 100%;
+      max-width: 1080px;
+      margin-inline: auto;
+      padding-inline: clamp(1rem, 4vw, 2.5rem);
+    }
+    .site-header { padding-block: 1.25rem; }
+    .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      min-height: 44px;
+      font-family: "Fraunces", "Fraunces Fallback", Georgia, "Times New Roman", serif;
+      font-size: 1.3rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1;
+      transition: color 0.18s ease;
+    }
+    .brand svg { width: 1.25rem; height: 1.25rem; color: var(--accent); }
+    .brand:hover { color: var(--accent); }
+    .header-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      color: var(--ink-muted);
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: color 0.18s ease;
+    }
+    .header-link:hover { color: var(--accent); }
+    main { flex: 1; display: flex; align-items: center; padding-block: clamp(2rem, 6vh, 4rem); }
+    .error {
+      max-width: 44rem;
+      padding-top: clamp(1.25rem, 2.4vw, 1.9rem);
+      border-top: 1px solid var(--line);
+    }
+    .error__code {
+      margin-bottom: 0.85rem;
+      color: var(--accent);
+      font-size: 0.9rem;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+    h1 {
+      font-family: "Fraunces", "Fraunces Fallback", Georgia, "Times New Roman", serif;
+      font-size: clamp(2.5rem, 5vw + 1rem, 5.15rem);
+      font-weight: 600;
+      line-height: 0.96;
+      letter-spacing: -0.03em;
+      text-wrap: balance;
+    }
+    h1 em { color: var(--accent); font-weight: 500; font-style: italic; }
+    .error p {
+      max-width: 52ch;
+      margin-top: 1.25rem;
+      color: var(--ink-muted);
+      font-size: 1.06rem;
+      text-wrap: pretty;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      margin-top: 1.9rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      min-height: 52px;
+      padding: 0.8rem 1.35rem;
+      border: 1px solid transparent;
+      border-radius: 6px;
+      font-size: 0.96rem;
+      font-weight: 600;
+      line-height: 1.2;
+      text-align: center;
+      transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.14s var(--ease-out);
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn svg { width: 1.12rem; height: 1.12rem; flex: none; }
+    .btn--ember { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+    .btn--ember:hover { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+    .btn--ghost { border-color: var(--border-ghost); color: var(--ink); }
+    .btn--ghost:hover { background: var(--accent-hover-tint); border-color: var(--accent); color: var(--accent); }
+    .quick-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem 1.5rem;
+      margin-top: 2rem;
+      padding: 0;
+      list-style: none;
+    }
+    .quick-links a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      color: var(--ink);
+      font-weight: 600;
+      text-decoration: underline;
+      text-decoration-color: var(--accent);
+      text-decoration-thickness: 2px;
+      text-underline-offset: 0.22em;
+      transition: color 0.18s ease;
+    }
+    .quick-links a:hover { color: var(--accent); }
+    .site-footer {
+      padding-block: 1.5rem 2rem;
+      border-top: 1px solid var(--line);
+      color: var(--ink-muted);
+      font-size: 0.85rem;
+    }
+    .site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.35rem 1.5rem; }
+    @media (prefers-reduced-motion: reduce) {
+      .btn:active { transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Le Brasier de Mvog-Ada, retour à l’accueil">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+        <span>Le Brasier</span>
+      </a>
+      <a class="header-link" href="/">Retour à l’accueil</a>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <div class="wrap">
+      <div class="error">
+        <p class="error__code">Erreur 404</p>
+        <h1>Cette page n’existe pas <em>(ou plus).</em></h1>
+        <p>Le lien est peut-être erroné, ou la page a été déplacée. Retournez à l’accueil pour retrouver la carte, les soirées live et karaoké, ainsi que l’accès au restaurant à Mvog-Ada, Yaoundé.</p>
+
+        <div class="actions">
+          <a class="btn btn--ember" href="/">Retour à l’accueil</a>
+          <a class="btn btn--ghost" href="https://wa.me/237677767413?text=Bonjour%20Le%20Brasier%20de%20Mvog-Ada%2C%20je%20souhaite%20commander%20ou%20r%C3%A9server%20une%20table." target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            Commander sur WhatsApp<span class="sr-only"> (nouvel onglet)</span>
+          </a>
+        </div>
+
+        <ul class="quick-links" aria-label="Liens utiles">
+          <li><a href="/#menu">Voir la carte</a></li>
+          <li><a href="/#commander">Commander ou réserver</a></li>
+          <li><a href="/#soirees">Soirées live</a></li>
+          <li><a href="/#visite">Nous trouver</a></li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Le Brasier de Mvog-Ada.</p>
+      <p>Site réalisé par Next Lens</p>
+    </div>
+  </footer>
+</body>
+</html>

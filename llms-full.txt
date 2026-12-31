@@ -1,0 +1,55 @@
+# Le Brasier de Mvog-Ada — Fiche complète pour agents IA
+
+> Guide structuré destiné aux agents de navigation, assistants conversationnels et moteurs d’indexation. Toutes les informations ci-dessous reflètent fidèlement le contenu visible de la page d’accueil.
+
+## 1. Identité et localisation
+
+- **Nom :** Le Brasier de Mvog-Ada
+- **Type :** Restaurant, grillades au feu de bois, cuisine camerounaise, bar avec musique live et karaoké
+- **Quartier / Ville / Pays :** Mvog-Ada, Yaoundé, Cameroun (`CM`)
+- **Adresse exacte (rue / repères) :** À confirmer auprès de l’établissement
+- **Coordonnées GPS :** `3.8627429, 11.5253929` (à vérifier sur place)
+- **Lien Google Maps :** https://www.google.com/maps/search/?api=1&query=3.8627429%2C11.5253929
+- **Fuseau horaire :** `Africa/Douala` (UTC+1)
+
+## 2. Contact et réservation
+
+- **Téléphone (E.164) :** `+237677767413` (`+237 677 76 74 13`)
+- **WhatsApp :** https://wa.me/237677767413
+- **Politique de réservation et commande :** Aucune réservation instantanée en ligne ni paiement sur le site ; le client ou l’agent prépare un message WhatsApp (ou appelle le `+237677767413`), et l’équipe confirme la disponibilité, la carte du jour et le prix avant validation.
+
+### Modèles d’URL WhatsApp prêts à l’emploi
+
+- **Réserver une table :** `https://wa.me/237677767413?text=Bonjour%20Le%20Brasier%20de%20Mvog-Ada%2C%20je%20souhaite%20r%C3%A9server%20une%20table%20pour%202%20personnes.`
+- **Demander le programme live / karaoké :** `https://wa.me/237677767413?text=Bonjour%2C%20pouvez-vous%20me%20communiquer%20le%20programme%20des%20soir%C3%A9es%20live%20et%20karaok%C3%A9%20%3F`
+
+## 3. Horaires et offre
+
+- **Horaires affichés :** Tous les jours (lundi à dimanche), `11:00` – `02:00` (à confirmer avec l’établissement).
+- **Familles de la carte (`#menu`) :**
+  1. **Grillades** — pièces cuites au feu de bois, à partager ou individuelles.
+  2. **Cuisine locale** — cuisine camerounaise et accompagnements traditionnels.
+  3. **Boissons** — boissons fraîches, chaudes et de la maison.
+- **Soirées (`#soirees`) :** Musique live et karaoké (jours, dates et horaires à confirmer).
+
+## 4. Règles strictes d’exactitude (à ne pas inventer)
+
+Les informations suivantes ne sont **pas encore publiées** et doivent être présentées comme **à confirmer** :
+- Noms précis des plats, accompagnements et boissons.
+- Prix des plats, formules ou boissons.
+- Rue exacte et points de repère détaillés.
+- Calendrier précis des groupes live et soirées karaoké.
+- Confirmation définitive des horaires `11 h – 02 h` et du numéro `+237 677 76 74 13`.
+
+## 5. Capacités de navigation agentique (WebMCP & DOM)
+
+La page d’accueil fonctionne entièrement **sans JavaScript** pour la lecture et les liens directs (`tel:`, `wa.me`, ancres `#menu`, `#commander`, `#soirees`, `#visite`). Lorsque JavaScript et `navigator.modelContext` (WebMCP) sont disponibles, la page expose :
+
+- `get_restaurant_info` : retourne les métadonnées vérifiées et le statut confirmé / à confirmer de chaque champ (incluant le thème actif).
+- `check_opening_status` : évalue si l’heure actuelle à Yaoundé (`Africa/Douala`) se situe entre `11:00` et `02:00`.
+- `prepare_whatsapp_inquiry` (également déclaré sur le formulaire `#whatsapp-composer` via `toolname` / `tooldescription`) : accepte `intent` (`Réserver`, `Commander`, `Programme`), `guests` (`1–40`), `time`, et `notes`, met à jour l’aperçu visible et retourne l’URL `https://wa.me/237677767413?text=...`.
+- `set_theme` : bascule ou définit le thème visuel (`dark`, `light`, ou `toggle`) entre *Braise nocturne* et *Pierre & Cendre*.
+
+## 6. Crédit
+
+- Site réalisé par Next Lens.

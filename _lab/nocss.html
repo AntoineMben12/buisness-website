@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <!--
+    TODO — À CONFIRMER PAR LE PROPRIÉTAIRE AVANT MISE EN LIGNE
+    1. Adresse exacte (rue, quartier, points de repère) : section #visite et "streetAddress" du JSON-LD.
+    2. Coordonnées GPS : 3.8627429, 11.5253929 — à vérifier sur place (lien Google Maps et "geo" du JSON-LD).
+    3. Carte : remplacer les 9 lignes génériques « nom à confirmer » par les vrais plats et boissons.
+    4. Prix : remplacer chaque « à confirmer » par le prix réel. N'ajouter "priceRange" au JSON-LD que s'il est confirmé.
+    5. Horaires : tous les jours de 11 h à 02 h — à confirmer (hero, #visite et JSON-LD).
+    6. Nom de domaine : remplacer https://www.example.com/ dans canonical, og:url, JSON-LD, robots.txt et sitemap.xml.
+    7. Image de partage 1200 × 630 : remplacer https://www.example.com/og-image.jpg (og:image, twitter:image, "image" du JSON-LD) par une photo réelle autorisée.
+    8. Google Business Profile : remplacer le placeholder "sameAs" du JSON-LD par l'URL vérifiée de la fiche, et aligner nom, adresse, téléphone et horaires (NAP).
+    Également à confirmer : le numéro +237&nbsp;677&nbsp;76&nbsp;74&nbsp;13 et la mention « Site réalisé par Next Lens ».
+  -->
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Le Brasier de Mvog-Ada | Grillades &amp; live à Yaoundé</title>
+  <meta name="description" content="Profitez d’une soirée chaleureuse à Yaoundé : grillades au feu de bois, cuisine camerounaise et musique live. Réservez ou commandez sur WhatsApp.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#16110E">
+  <meta name="color-scheme" content="dark">
+  <meta name="geo.region" content="CM">
+  <meta name="geo.placename" content="Mvog-Ada, Yaoundé">
+
+  <!-- TODO domaine : remplacer https://www.example.com/ par l'URL finale (canonical, og:url, JSON-LD, robots.txt, sitemap.xml). -->
+  <link rel="canonical" href="https://www.example.com/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Open Graph / Twitter — TODO og:image : ajouter une photo réelle 1200 × 630 à cette URL. -->
+  <meta property="og:type" content="restaurant">
+  <meta property="og:locale" content="fr_CM">
+  <meta property="og:site_name" content="Le Brasier de Mvog-Ada">
+  <meta property="og:title" content="Le Brasier de Mvog-Ada | Grillades &amp; musique live à Yaoundé">
+  <meta property="og:description" content="Profitez d’une soirée chaleureuse à Yaoundé : grillades au feu de bois, cuisine camerounaise et musique live. Réservez ou commandez sur WhatsApp.">
+  <meta property="og:url" content="https://www.example.com/">
+  <meta property="og:image" content="https://www.example.com/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Le Brasier de Mvog-Ada, grillades au feu de bois et soirées live à Yaoundé (image à confirmer)">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Le Brasier de Mvog-Ada | Grillades &amp; musique live à Yaoundé">
+  <meta name="twitter:description" content="Grillades au feu de bois, cuisine camerounaise et musique live à Mvog-Ada, Yaoundé. Réservez votre table ou commandez sur WhatsApp.">
+  <meta name="twitter:image" content="https://www.example.com/og-image.jpg">
+  <meta name="twitter:image:alt" content="Le Brasier de Mvog-Ada, grillades au feu de bois et soirées live à Yaoundé (image à confirmer)">
+
+  <!-- Seule police critique du premier écran (titre) ; les autres se chargent via @font-face avec font-display: swap. -->
+  
+  <!--
+    Données structurées — TODO propriétaire : streetAddress et sameAs (Google Business Profile) sont des placeholders.
+    « priceRange » est volontairement omis tant qu'il n'est pas confirmé. Aucun avis ni note n'est déclaré.
+  -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "@id": "https://www.example.com/#restaurant",
+    "name": "Le Brasier de Mvog-Ada",
+    "url": "https://www.example.com/",
+    "telephone": "+237677767413",
+    "image": "https://www.example.com/og-image.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "À confirmer",
+      "addressLocality": "Yaoundé",
+      "addressCountry": "CM"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 3.8627429,
+      "longitude": 11.5253929
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "11:00",
+        "closes": "02:00"
+      }
+    ],
+    "servesCuisine": ["Camerounaise", "Grillades"],
+    "hasMenu": "https://www.example.com/#menu",
+    "acceptsReservations": "https://wa.me/237677767413",
+    "sameAs": ["https://www.example.com/google-business-profile-a-confirmer"]
+  }
+  </script>
+
+  <style>.sprite{display:none}.hearth__art{display:none}.icon,.soiree__icon{width:1em;height:1em}.brand__mark{width:1em;height:1em}</style>
+</head>
+<body id="top">
+  <!-- Icônes SVG inline : jeu Lucide (trait 1,8) + glyphe officiel WhatsApp (Simple Icons, rempli). -->
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-map-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+    <symbol id="i-utensils" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></symbol>
+    <symbol id="i-wine" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 22h8"/><path d="M7 10h10"/><path d="M12 15v7"/><path d="M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+  <div class="top-sentinel" aria-hidden="true"></div>
+
+  <header class="site-header" data-header>
+    <div class="site-header__inner">
+      <a class="brand" href="#top" aria-label="Le Brasier de Mvog-Ada, retour en haut de page">
+        <svg class="brand__mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-flame"></use></svg>
+        <span>Le Brasier</span>
+      </a>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Navigation principale">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#menu">Carte</a></li>
+          <li><a class="site-nav__link" href="#soirees">Soirées live</a></li>
+          <li><a class="site-nav__link" href="#visite">Nous trouver</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="btn btn--ember btn--header" href="https://wa.me/237677767413?text=Bonjour%20Le%20Brasier%20de%20Mvog-Ada%2C%20je%20souhaite%20commander%20ou%20r%C3%A9server%20une%20table." target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg>
+          <span>WhatsApp<span class="sr-only"> (nouvel onglet)</span></span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Ouvrir le menu de navigation" data-nav-toggle>
+          <svg class="icon nav-toggle__open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-menu"></use></svg>
+          <svg class="icon nav-toggle__close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-x"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="hero__kicker" data-enter style="--enter-delay: 20ms">
+            <span class="hero__dot" aria-hidden="true"></span>
+            Restaurant · Mvog-Ada, Yaoundé
+          </p>
+
+          <h1 class="hero__title" id="hero-title" data-enter style="--enter-delay: 70ms">
+            <span class="hero__name">Le Brasier</span>
+            <span class="hero__place">de Mvog-Ada :</span>
+            <span class="hero__claim">grillades et musique live à Yaoundé</span>
+          </h1>
+
+          <p class="hero__lead" data-enter style="--enter-delay: 140ms">
+            Grillades au feu de bois, cuisine camerounaise et musique live : un lieu simple et chaleureux pour manger, boire et prolonger la soirée entre amis ou en famille.
+          </p>
+
+          <div class="hero__actions" data-enter style="--enter-delay: 210ms">
+            <a class="btn btn--ember" href="https://wa.me/237677767413?text=Bonjour%20Le%20Brasier%20de%20Mvog-Ada%2C%20je%20souhaite%20commander%20ou%20r%C3%A9server%20une%20table." target="_blank" rel="noopener noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg>
+              Commander sur WhatsApp<span class="sr-only"> (nouvel onglet)</span>
+            </a>
+            <a class="btn btn--ghost" href="tel:+237677767413">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-phone"></use></svg>
+              Appeler le restaurant
+            </a>
+          </div>
+
+          <p class="hero__hours" data-enter style="--enter-delay: 280ms">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-clock"></use></svg>
+            <span>Tous les jours, 11 h – 02 h <span class="hero__hours-pending">(horaires à confirmer)</span></span>
+          </p>
+        </div>
+
+        <div class="hero__visual" data-enter style="--enter-delay: 180ms">
+          <div class="hearth">
+            <div class="hearth__frame">
+              <svg class="hearth__art" viewBox="0 0 520 520" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                <defs>
+                  <radialGradient id="hb-halo" cx="50%" cy="46%" r="56%">
+                    <stop offset="0" stop-color="#FF6B2A" stop-opacity=".24"/>
+                    <stop offset=".55" stop-color="#FF6B2A" stop-opacity=".07"/>
+                    <stop offset="1" stop-color="#FF6B2A" stop-opacity="0"/>
+                  </radialGradient>
+                  <radialGradient id="hb-bed" cx="50%" cy="50%" r="50%">
+                    <stop offset="0" stop-color="#FFC17A" stop-opacity=".9"/>
+                    <stop offset=".45" stop-color="#FF6B2A" stop-opacity=".55"/>
+                    <stop offset="1" stop-color="#FF6B2A" stop-opacity="0"/>
+                  </radialGradient>
+                  <linearGradient id="hb-back" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#C23E15"/>
+                    <stop offset=".55" stop-color="#E8541E"/>
+                    <stop offset="1" stop-color="#FF6B2A"/>
+                  </linearGradient>
+                  <linearGradient id="hb-front" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#FF9A4C"/>
+                    <stop offset=".5" stop-color="#FF6B2A"/>
+                    <stop offset="1" stop-color="#D94718"/>
+                  </linearGradient>
+                  <linearGradient id="hb-mid" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#FFD08C"/>
+                    <stop offset=".55" stop-color="#FF9646"/>
+                    <stop offset="1" stop-color="#FF6B2A"/>
+                  </linearGradient>
+                  <linearGradient id="hb-core" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#FFF1D8"/>
+                    <stop offset=".6" stop-color="#FFC57E"/>
+                    <stop offset="1" stop-color="#FF9646"/>
+                  </linearGradient>
+                </defs>
+
+                <circle cx="260" cy="260" r="248" fill="#1d1511"/>
+                <circle cx="260" cy="260" r="248" fill="url(#hb-halo)"/>
+                <circle cx="260" cy="260" r="236" fill="none" stroke="#8A6753" stroke-opacity=".72" stroke-width="1.5" stroke-linecap="round" stroke-dasharray=".5 9.5"/>
+                <circle cx="260" cy="260" r="220" fill="none" stroke="#FF6B2A" stroke-opacity=".82" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="150 1232.3" transform="rotate(-128 260 260)"/>
+                <circle cx="424" cy="407" r="2.6" fill="#FF6B2A"/>
+                <circle cx="260" cy="260" r="248" fill="none" stroke="#F5EDE0" stroke-opacity=".22"/>
+
+                <g class="hearth__glow">
+                  <ellipse cx="260" cy="420" rx="170" ry="44" fill="url(#hb-bed)"/>
+                </g>
+
+                <g class="hearth__flames">
+                  <path d="M232 412 C196 410 174 384 178 352 C182 322 202 304 208 274 C212 252 206 228 194 206 C226 218 246 244 250 274 C262 250 272 230 286 212 C282 246 290 276 304 304 C318 334 322 374 300 398 C280 418 252 418 232 412 Z" fill="url(#hb-back)"/>
+                  <path d="M282 420 C238 418 212 390 214 356 C216 324 238 306 246 276 C252 250 246 224 232 200 C264 214 286 244 294 276 C302 236 302 184 318 84 C342 134 350 184 350 226 C362 214 372 198 378 180 C388 222 380 262 360 294 C376 288 388 276 396 260 C404 302 396 352 368 382 C348 404 318 422 282 420 Z" fill="url(#hb-front)"/>
+                  <path d="M286 412 C260 410 244 392 248 370 C252 348 270 334 278 308 C284 288 280 268 272 252 C294 266 308 290 310 314 C318 294 330 276 344 262 C344 292 356 316 358 344 C362 380 334 412 286 412 Z" fill="url(#hb-mid)"/>
+                  <path d="M292 408 C276 406 268 392 272 378 C276 362 292 352 296 336 C304 350 318 362 320 378 C322 396 310 410 292 408 Z" fill="url(#hb-core)"/>
+                </g>
+
+                <g>
+                  <g transform="rotate(-16 308 406)">
+                    <rect x="232" y="388" width="150" height="36" rx="18" fill="#2E2019" stroke="#6E4E3B" stroke-width="1.5"/>
+                    <ellipse cx="374" cy="406" rx="9" ry="18" fill="#241811" stroke="#8A6753" stroke-width="1.2"/>
+                    <path d="M262 402h38M318 410h34" fill="none" stroke="#FF6B2A" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+                  </g>
+                  <g transform="rotate(14 212 404)">
+                    <rect x="140" y="386" width="146" height="36" rx="18" fill="#3A281E" stroke="#6E4E3B" stroke-width="1.5"/>
+                    <ellipse cx="278" cy="404" rx="9" ry="18" fill="#2A1C15" stroke="#8A6753" stroke-width="1.2"/>
+                    <path d="M168 398h34M216 410h40" fill="none" stroke="#FF6B2A" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+                  </g>
+                </g>
+
+                <g>
+                  <circle cx="148" cy="427" r="3" fill="#FF8A3D"/>
+                  <circle cx="376" cy="426" r="2.5" fill="#FFC17A"/>
+                  <circle cx="198" cy="446" r="2.2" fill="#FF6B2A"/>
+                  <circle cx="330" cy="448" r="3" fill="#FF8A3D"/>
+                  <circle cx="262" cy="450" r="2" fill="#FFC17A"/>
+                  <circle cx="412" cy="398" r="2" fill="#FF6B2A"/>
+                  <circle cx="108" cy="392" r="2" fill="#FF8A3D"/>
+                </g>
+              </svg>
+
+              <div class="hearth__sparks" aria-hidden="true">
+                <span class="hearth__spark" style="--x: 43%; --y: 60%; --size: 4px; --rise: 170px; --drift: -16px; --dur: 9s; --delay: -2s;"></span>
+                <span class="hearth__spark hearth__spark--pale" style="--x: 51%; --y: 55%; --size: 3px; --rise: 190px; --drift: 12px; --dur: 11s; --delay: -6s;"></span>
+                <span class="hearth__spark" style="--x: 58%; --y: 61%; --size: 4px; --rise: 160px; --drift: 20px; --dur: 8.5s; --delay: -4s;"></span>
+                <span class="hearth__spark" style="--x: 47%; --y: 66%; --size: 3px; --rise: 145px; --drift: -22px; --dur: 10s; --delay: -8s;"></span>
+                <span class="hearth__spark hearth__spark--pale" style="--x: 61%; --y: 68%; --size: 3px; --rise: 175px; --drift: -10px; --dur: 12.5s; --delay: -3s;"></span>
+                <span class="hearth__spark" style="--x: 38%; --y: 68%; --size: 2.5px; --rise: 135px; --drift: 14px; --dur: 10.5s; --delay: -7.5s;"></span>
+                <span class="hearth__spark" style="--x: 54%; --y: 50%; --size: 2.5px; --rise: 150px; --drift: -8px; --dur: 13s; --delay: -10s;"></span>
+              </div>
+            </div>
+            <p class="hearth__caption">Tout commence par le feu.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--menu" id="menu" aria-labelledby="menu-title">
+      <div class="container section__inner" data-reveal>
+        <header class="section__head">
+          <h2 class="section__title" id="menu-title">La carte</h2>
+          <p class="section__lead">Des grillades au feu de bois, la cuisine camerounaise et de quoi boire, à partager autour de la table. La carte détaillée et les prix sont à confirmer avec l’établissement.</p>
+        </header>
+
+        <div class="menu__groups">
+          <div class="menu__group">
+            <div class="menu__group-head">
+              <span class="menu__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-flame"></use></svg></span>
+              <h3 class="menu__group-title">Grillades</h3>
+            </div>
+            <p class="menu__desc">La spécialité de la maison : des pièces cuites au feu de bois, à partager ou à garder pour soi.</p>
+            <ul class="menu__list">
+              <li class="menu__item">
+                <span class="menu__info"><span class="menu__name">Grillade au feu de bois</span><span class="menu__pending">nom à confirmer</span></span>
+                <span class="menu__price">à confirmer</span>
+              </li>
+              <li class="menu__item">
+                <span class="menu__info"><span class="menu__name">Spécialité grillée</span><span class="menu__pending">nom à confirmer</span></span>
+                <span class="menu__price">à confirmer</span>
+              </li>
+              <li class="menu__item">
+                <span class="menu__info"><span class="menu__name">Assortiment à partager</span><span class="menu__pending">nom à confirmer</span></span>
+                <span class="menu__price">à confirmer</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu__group">
+            <div class="menu__group-head">
+              <span class="menu__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-utensils"></use></svg></span>
+              <h3 class="menu__group-title">Cuisine locale</h3>
+            </div>
+            <p class="menu__desc">La cuisine camerounaise, à découvrir ou à retrouver autour de la table.</p>
+            <ul class="menu__list">
+              <li class="menu__item">
+                <span class="menu__info"><span class="menu__name">Plat camerounais</span><span class="menu__pending">nom à confirmer</span></span>
+                <span class="menu__price">à confirmer</span>
+              </li>
+              <li class="menu__item">
+                <span class="menu__info"><span class="menu__name">Spécialité locale</span><span class="menu__pending">nom à confirmer</span></span>
+                <span class="menu__price">à confirmer</span>
+              </li>
+              <li class="menu__item">
+                <span class="menu__info"><span class="menu__name">Accompagnement traditionnel</span><span class="menu__pending">nom à confirmer</span></span>
+                <span class="menu__price">à confirmer</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu__group">
+            <div class="menu__group-head">
+              <span class="menu__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" focusable="false"><use href="#i-wine"></use></svg></span>
+              <h3 class="menu__group-title">Boissons</h3>
+            </div>
+            <p class="menu__desc">De quoi accompagner le repas et faire durer la soirée.</p>
+            <ul class="menu__list">
+              <li class="menu__item">
+                <span class="menu__info"><span class="menu__name">Boisson fraîche</span><span class="menu__pending">nom à confirmer</span></span>
+                <span class="menu__price">à confirmer</span>
+              </li>
+              <li class="menu__item">
+                <span class="menu__info"><span class="menu__name">Boisson chaude</span><span class="menu__pending">nom à confirmer</span></span>
+                <span class="menu__price">à confirmer</span>
+              </li>
+              <li class="menu__item">
+                <span class="menu__info"><span class="menu__name">Boisson de la maison</span><span class="menu__pending">nom à confirmer</span></span>
+                <span class="menu__price">à confirmer</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <aside class="order-note" aria-labelledby="order-title">
+          <div>
+            <h3 class="order-note__title" id="order-title">Commander ou réserver</h3>
+            <p class="order-note__text">Pour commander ou réserver, envoyez un message WhatsApp avec votre demande : nombre de personnes, date et heure souhaitées. L’équipe vous confirme la disponibilité et le prix avant de valider.</p>
+          </div>
+          <a class="btn btn--ember" href="https://wa.me/237677767413?text=Bonjour%20Le%20Brasier%20de%20Mvog-Ada%2C%20je%20souhaite%20commander%20ou%20r%C3%A9server%20une%20table." target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg>
+            Commander sur WhatsApp<span class="sr-only"> (nouvel onglet)</span>
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section--soirees" id="soirees" aria-labelledby="soirees-title">
+      <div class="container section__inner" data-reveal>
+        <header class="section__head">
+          <h2 class="section__title" id="soirees-title">Soirées live et karaoké</h2>
+          <p class="section__lead">La musique fait partie de la soirée. Groupes en live et karaoké rythment les soirées du Brasier ; le programme et les horaires exacts sont à confirmer avec l’équipe.</p>
+        </header>
+
+        <div class="soirees__grid">
+          <article class="soiree" aria-labelledby="soiree-live-title">
+            <div class="soiree__head">
+              <svg class="soiree__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-music"></use></svg>
+              <h3 class="soiree__title" id="soiree-live-title">Musique live</h3>
+            </div>
+            <p class="soiree__text">Des groupes en live se produisent au Brasier pour accompagner votre repas et prolonger la soirée. Demandez le programme des prochaines dates.</p>
+            <p class="soiree__meta">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-calendar"></use></svg>
+              Jours et horaires à confirmer
+            </p>
+          </article>
+
+          <article class="soiree" aria-labelledby="soiree-karaoke-title">
+            <div class="soiree__head">
+              <svg class="soiree__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-mic"></use></svg>
+              <h3 class="soiree__title" id="soiree-karaoke-title">Karaoké</h3>
+            </div>
+            <p class="soiree__text">Prenez le micro, choisissez votre morceau et faites chanter la salle. Les dates des prochaines soirées karaoké sont à confirmer.</p>
+            <p class="soiree__meta">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-calendar"></use></svg>
+              Dates et horaires à confirmer
+            </p>
+          </article>
+        </div>
+
+        <div class="soirees__actions">
+          <a class="btn btn--ghost" href="https://wa.me/237677767413?text=Bonjour%2C%20pouvez-vous%20me%20communiquer%20le%20programme%20des%20soir%C3%A9es%20live%20et%20karaok%C3%A9%20%3F" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg>
+            Demander le programme des soirées<span class="sr-only"> (nouvel onglet)</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--visite" id="visite" aria-labelledby="visite-title">
+      <div class="container section__inner" data-reveal>
+        <header class="section__head">
+          <h2 class="section__title" id="visite-title">Nous trouver</h2>
+          <p class="section__lead">Le Brasier se trouve à Mvog-Ada, à Yaoundé. Appelez-nous ou écrivez-nous sur WhatsApp pour préparer votre venue ; l’adresse exacte est à confirmer avec l’établissement.</p>
+        </header>
+
+        <div class="visite__grid">
+          <div class="visite__contact">
+            <p class="visite__place"><span>Mvog-Ada</span><span>Yaoundé, Cameroun</span></p>
+            <p class="visite__pending">Adresse exacte : à confirmer</p>
+
+            <ul class="contact-list">
+              <li>
+                <a class="contact-link" href="https://www.google.com/maps/search/?api=1&amp;query=3.8627429%2C11.5253929" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-map-pin"></use></svg>
+                  <span>Voir sur Google Maps<span class="sr-only"> (nouvel onglet)</span></span>
+                  <svg class="icon icon--ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg>
+                </a>
+              </li>
+              <li>
+                <a class="contact-link" href="tel:+237677767413">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-phone"></use></svg>
+                  <span>+237&nbsp;677&nbsp;76&nbsp;74&nbsp;13</span>
+                </a>
+              </li>
+              <li>
+                <a class="contact-link" href="https://wa.me/237677767413?text=Bonjour%20Le%20Brasier%2C%20j%27ai%20une%20question." target="_blank" rel="noopener noreferrer">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg>
+                  <span>Écrire sur WhatsApp<span class="sr-only"> (nouvel onglet)</span></span>
+                </a>
+              </li>
+            </ul>
+
+            <p class="visite__foot">Commandes et réservations par téléphone ou sur WhatsApp.</p>
+          </div>
+
+          <div class="hours" role="group" aria-labelledby="hours-title">
+            <h3 class="hours__title" id="hours-title">Horaires d’ouverture</h3>
+            <dl class="hours__list">
+              <div class="hours__row"><dt class="hours__day">Lundi</dt><dd class="hours__time">11 h – 02 h</dd></div>
+              <div class="hours__row"><dt class="hours__day">Mardi</dt><dd class="hours__time">11 h – 02 h</dd></div>
+              <div class="hours__row"><dt class="hours__day">Mercredi</dt><dd class="hours__time">11 h – 02 h</dd></div>
+              <div class="hours__row"><dt class="hours__day">Jeudi</dt><dd class="hours__time">11 h – 02 h</dd></div>
+              <div class="hours__row"><dt class="hours__day">Vendredi</dt><dd class="hours__time">11 h – 02 h</dd></div>
+              <div class="hours__row"><dt class="hours__day">Samedi</dt><dd class="hours__time">11 h – 02 h</dd></div>
+              <div class="hours__row"><dt class="hours__day">Dimanche</dt><dd class="hours__time">11 h – 02 h</dd></div>
+            </dl>
+            <p class="hours__note">Horaires à confirmer avec l’établissement.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <p class="site-footer__name">Le Brasier <em>de Mvog-Ada</em></p>
+        <p class="site-footer__tagline">Grillades au feu de bois et musique live à <span class="nowrap">Mvog-Ada</span>, Yaoundé.</p>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Liens de pied de page">
+        <ul>
+          <li><a href="#menu">Carte</a></li>
+          <li><a href="#soirees">Soirées live</a></li>
+          <li><a href="#visite">Nous trouver</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__legal">
+        <p>© 2026 Le Brasier de Mvog-Ada. Tous droits réservés.</p>
+        <p class="site-footer__credit">Site réalisé par Next Lens</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module">
+    // Script en portée de module (aucune variable globale) ; exécuté après l'analyse du document.
+    const root = document.documentElement;
+    const header = document.querySelector('[data-header]');
+    const toggle = document.querySelector('[data-nav-toggle]');
+    const nav = document.querySelector('#primary-nav');
+    const sentinel = document.querySelector('.top-sentinel');
+
+    // Fond de l'en-tête au scroll : IntersectionObserver sur une sentinelle, aucun listener de scroll.
+    if (header && sentinel && 'IntersectionObserver' in window) {
+      const headerObserver = new IntersectionObserver(([entry]) => {
+        header.classList.toggle('is-scrolled', !entry.isIntersecting);
+      }, { threshold: 0 });
+      headerObserver.observe(sentinel);
+    } else if (header) {
+      header.classList.add('is-scrolled');
+    }
+
+    // Menu mobile : divulgation accessible, fermeture par Échap, clic extérieur ou choix d'une ancre.
+    if (header && toggle && nav) {
+      const setMenu = (open) => {
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.setAttribute('aria-label', open ? 'Fermer le menu de navigation' : 'Ouvrir le menu de navigation');
+        nav.classList.toggle('is-open', open);
+      };
+      const isOpen = () => toggle.getAttribute('aria-expanded') === 'true';
+
+      toggle.addEventListener('click', () => setMenu(!isOpen()));
+      nav.addEventListener('click', (event) => {
+        if (event.target instanceof Element && event.target.closest('a')) setMenu(false);
+      });
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && isOpen()) {
+          setMenu(false);
+          toggle.focus();
+        }
+      });
+      document.addEventListener('pointerdown', (event) => {
+        if (isOpen() && event.target instanceof Node && !header.contains(event.target)) setMenu(false);
+      });
+      const desktop = window.matchMedia('(min-width: 768px)');
+      desktop.addEventListener('change', (event) => {
+        if (event.matches) setMenu(false);
+      });
+    }
+
+    // Révélation unique de chaque section, une fois qu'elle entre dans le viewport.
+    const revealItems = document.querySelectorAll('[data-reveal]');
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (revealItems.length && 'IntersectionObserver' in window && !reducedMotion) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        });
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+      revealItems.forEach((item) => revealObserver.observe(item));
+    } else {
+      revealItems.forEach((item) => item.classList.add('is-visible'));
+    }
+  </script>
+</body>
+</html>

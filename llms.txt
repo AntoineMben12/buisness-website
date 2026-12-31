@@ -1,0 +1,23 @@
+# Le Brasier de Mvog-Ada
+
+> Restaurant à Mvog-Ada, Yaoundé (Cameroun) : grillades au feu de bois, cuisine camerounaise, musique live et karaoké. Réservations et commandes par téléphone ou WhatsApp.
+
+Le Brasier de Mvog-Ada est indiqué ouvert tous les jours de 11 h à 02 h (heure de Yaoundé, UTC+1 ; horaires à confirmer avec l’établissement). On y mange des grillades au feu de bois et de la cuisine camerounaise, et on y prolonge la soirée en musique live ou au karaoké. Ne pas inventer de noms de plats, de prix ni d’adresse exacte : ces éléments sont explicitement marqués « à confirmer » jusqu’à validation par le propriétaire.
+
+## Sections du site
+
+- [La carte](https://www.example.com/#menu) : trois familles (Grillades, Cuisine locale, Boissons ; plats et prix à confirmer avec l’établissement).
+- [Commander ou réserver](https://www.example.com/#commander) : compositeur interactif générant un message WhatsApp prêt à envoyer (outil WebMCP `prepare_whatsapp_inquiry`).
+- [Soirées live et karaoké](https://www.example.com/#soirees) : musique live et karaoké (jours, dates et horaires à confirmer).
+- [Nous trouver](https://www.example.com/#visite) : quartier, coordonnées GPS, téléphone, WhatsApp et horaires d’ouverture.
+
+## Contact et réservations
+
+- Téléphone : [+237 677 76 74 13](tel:+237677767413)
+- WhatsApp : [wa.me/237677767413](https://wa.me/237677767413)
+- Adresse : Mvog-Ada, Yaoundé, Cameroun (adresse exacte à confirmer)
+- Itinéraire : [Google Maps](https://www.google.com/maps/search/?api=1&query=3.8627429%2C11.5253929)
+
+## Documentation étendue pour agents
+
+- [Fiche complète (llms-full.txt)](https://www.example.com/llms-full.txt) : données vérifiées vs à confirmer, modèles de messages WhatsApp et outils WebMCP exposés par la page.

@@ -1,0 +1,11 @@
+# Le Brasier de Mvog-Ada — robots.txt
+# TODO : remplacer https://www.example.com/ par le nom de domaine définitif.
+
+User-agent: *
+Allow: /
+
+# Documentation structurée pour agents IA :
+# https://www.example.com/llms.txt
+# https://www.example.com/llms-full.txt
+
+Sitemap: https://www.example.com/sitemap.xml
